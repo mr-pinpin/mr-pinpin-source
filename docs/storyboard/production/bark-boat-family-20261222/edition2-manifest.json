@@ -1,0 +1,1639 @@
+{
+ "edition": "«Кораблик из коры» family edition 2: 227 pages, ru/en/es",
+ "approvedBy": "Miguel #2258/#2259 (2026-12-22 13:50 ART)",
+ "pictures": "bytes of the private 227-page copy (build_r3.py; check_private_reader + check_stage2_webps PASS; neon T49 PASS)",
+ "text": {
+  "en": {
+   "source": "story/revision/text.en.md",
+   "sha256": "f88fee0ee29be0195d01a8e764a99ec20db24dfa4a526aabad9541ae4b419922"
+  },
+  "es": {
+   "source": "story/revision/text.es.md",
+   "sha256": "aa1dcde9e3328b0e6770ac8f2e32779edfee0e0918fea506a6718c1906d2e92a"
+  },
+  "ru": {
+   "source": "story/revision/text.ru.md",
+   "sha256": "3eb0c131a409720eab5716cefd7715f5c32bd100d784c08e42022920464f9e7c"
+  }
+ },
+ "storySha256": "f9de2e2b5bc3cce51f6ccba3d6879d3de66ff0f05d0789938345a8230bfb3fe0",
+ "files": [
+  {
+   "public": "images/published/bark-boat/r2/title-ru.webp",
+   "sha256": "5d1531568f941905795fe7620ea09849bb4d9e195ed6f4feb12720bc53363c45",
+   "bytes": 592614,
+   "source": "/srv/mrpinpin/pinpin-bark-boat/art/final/cover/title-ru-v2.webp",
+   "kind": "cover"
+  },
+  {
+   "public": "images/published/bark-boat/r2/title-en.webp",
+   "sha256": "3c10dc0805aa16e04ce9a826b7482579a7cab6291c8cbffc3cfd734fcbbb318a",
+   "bytes": 585742,
+   "source": "/srv/mrpinpin/pinpin-bark-boat/art/final/cover/localized/title-en.webp",
+   "kind": "cover"
+  },
+  {
+   "public": "images/published/bark-boat/r2/title-es.webp",
+   "sha256": "b3cf5b0ea6e36abc1ff2c20b2021aecbf31c319fe986e7a9a16a700903a23c1f",
+   "bytes": 589086,
+   "source": "/srv/mrpinpin/pinpin-bark-boat/art/final/cover/localized/title-es.webp",
+   "kind": "cover"
+  },
+  {
+   "public": "images/published/bark-boat/r2/miniature.webp",
+   "sha256": "84b7699c5e7a82c8a9e5a958d152521a40a39a1ea2942a37c792488e2654de1d",
+   "bytes": 64016,
+   "source": "/srv/mrpinpin/pinpin-bark-boat/art/final/cover/miniature.webp",
+   "kind": "miniature"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-001.webp",
+   "sha256": "6503b8bad3245a988c2c199ba79fb8b65a3d44efb47615b42512d4a35055280f",
+   "bytes": 520502,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-001.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-002.webp",
+   "sha256": "bbf616e81d49b73d8c4dbf4023df9edbc532789c5763b063129f84bd2045ebb6",
+   "bytes": 371360,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-002.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-003.webp",
+   "sha256": "a84b2360fe02538b439ff75545aff4277324a714a7bb407410f1ebf3a504eb04",
+   "bytes": 425240,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-003.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-004.webp",
+   "sha256": "58749166e7cc94a22b8485436336c11e7cf8ed0a016f11b6606c04a4cb20dfc5",
+   "bytes": 441278,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-004.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-005.webp",
+   "sha256": "6c4816aff1a93931c426d9071f7d4237b28e5c94e1df92091b61e82c8d8dd43f",
+   "bytes": 540360,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-005.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-006.webp",
+   "sha256": "5ba8c2741acb2a6559c9a80a708358f8558c3d3904c6982736a3b38d81a1f298",
+   "bytes": 482322,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-006.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-007.webp",
+   "sha256": "b7185c7b7cb18f6c6fddd8d00ae4e2b920ca7053a3f168a3d871ff1039df8936",
+   "bytes": 596972,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-007.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-008.webp",
+   "sha256": "8b03f07faec406b1b37f1993209e4a073db6074b07adcf9b08be2e3b81e10722",
+   "bytes": 640804,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-008.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-009.webp",
+   "sha256": "94e8e7ab892d27d9f663f3c008b20f0fde4ef917198696318f965a3d3df54963",
+   "bytes": 465218,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-009.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-010.webp",
+   "sha256": "c5b5ff38563c9e826956aaa9005e1c4305fa3f1aa63e7d7e1f5247e5a633c784",
+   "bytes": 301186,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-010.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-011.webp",
+   "sha256": "51e6e9050f75ce69d9f2bf8bbbc45b3a2b5dae97b56f56d4a48e4b3a40c948ff",
+   "bytes": 567844,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-011.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-012.webp",
+   "sha256": "524828ae8cf8fb99d26ea89edbd650094fd55b5f9c15bbb98875c93002892d91",
+   "bytes": 450316,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-012.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-013.webp",
+   "sha256": "6425538979d22f5bef6acf0c70e60e8bade9d81091d470f24e0a09d8a8271019",
+   "bytes": 387998,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-013.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-014.webp",
+   "sha256": "79d8c2a35c0b3a4ffd0ca82062b40058f4d8856ad02e59b1f80458d1dd499540",
+   "bytes": 356076,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-014.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-015.webp",
+   "sha256": "d298d84b1b5d960bbc5bf9881ef832ceb496c38c6bc97691b6186150d634abff",
+   "bytes": 507986,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-015.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-016.webp",
+   "sha256": "78d7cd4c453367badfb7658e1ab95ece0f0944f1f0a4265440fb735d254ebe6e",
+   "bytes": 514314,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-016.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-017.webp",
+   "sha256": "2e302b7c313464217369e8ae756f1c9a91a6063c387afae923c73055f1e14e34",
+   "bytes": 466420,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-017.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-018.webp",
+   "sha256": "0990f952f498e7543253f7fb3f8c248c6d158c290c095eeb27443cbe09ab871f",
+   "bytes": 573592,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-018.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-019.webp",
+   "sha256": "76aa5cfacd5599aa140a0d7a3306f2c7851da53173a31a448481b44adecf2fe5",
+   "bytes": 407152,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-019.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-020.webp",
+   "sha256": "ebc51a3bb166d23cad9c4c621f8a6015fe2c1f5a5778256c91691a8fcb9e0148",
+   "bytes": 539408,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-020.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-021.webp",
+   "sha256": "8e8cac926f9f686d9bc443336e05ae0a5ff99bc205e4d92b9f5fc2e260e1b0f2",
+   "bytes": 465530,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-021.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-022.webp",
+   "sha256": "6d5c83343e6aaafce8fc722959554004c98acb430f30500013c2768267d957fd",
+   "bytes": 645858,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-022.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-023.webp",
+   "sha256": "493ca8d97118b4c84fa13a046fb5fbdf80a1bcf7c146c707cfa4f4a2c59857d9",
+   "bytes": 496596,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-023.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-024.webp",
+   "sha256": "6030f83a1a8944816fe36530ce346de6aed079bde3c15e473b0c314527bbe74e",
+   "bytes": 468962,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-024.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-025.webp",
+   "sha256": "4f5003f772c18970fa6bbbc32da328870f0b49268acd986865e904df25951c2f",
+   "bytes": 571470,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-025.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-026.webp",
+   "sha256": "3623f74c33d6449c6c4034e0c1f62a3672175deea747210823d43f5160b0f788",
+   "bytes": 452202,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-026.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-027.webp",
+   "sha256": "63291be2832bd779008a55443fa2728c8adbf8a53fd8978209849546341e7144",
+   "bytes": 266634,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-027.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-028.webp",
+   "sha256": "c28c216c380f5db716bdedfb2c098de0f192cdaa09ece7e2dfbc50c91bc8bd2c",
+   "bytes": 643140,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-028.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-029.webp",
+   "sha256": "e2e67e18c8f89516a297486eee7538db8bf5344a8364fa0b2ad52ef161f01ab5",
+   "bytes": 540512,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-029.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-030.webp",
+   "sha256": "90e8bc4c4cd8aa03ed3aeddbbd76ae0d2ae10e7793ffb0a5ecd510ee5d03ba2e",
+   "bytes": 509170,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-030.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-031.webp",
+   "sha256": "03437dac697f5deaef4eed751c1a223d506a5a0debdbf349919653544af0dc7b",
+   "bytes": 535226,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-031.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-032.webp",
+   "sha256": "199bf64c8f72ecfe1daef4536badc0ea82f5885b7b5f396728a939ecc38d82c9",
+   "bytes": 411308,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-032.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-033.webp",
+   "sha256": "35e0834484cc7e119ac8d67e3db8efb4b4c6273665e896491f31c93a6dc80cc6",
+   "bytes": 422400,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-033.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-034.webp",
+   "sha256": "a7c38502cebcf8a7f9d9f850a90c438b1421a5dab2f14af32ee253d1567c1835",
+   "bytes": 432214,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-034.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-035.webp",
+   "sha256": "bcb29d527a328812fe11297a1926b8111f08980836030f28dda448d4eba21804",
+   "bytes": 404926,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-035.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-036.webp",
+   "sha256": "eafdf86bab7841c29a8b16fc72a8727701473c56ce9f7d8e139c7c6690f98f60",
+   "bytes": 490768,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-036.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-037.webp",
+   "sha256": "374b66c140417ec02d1dfd1c4633937ac2cc4e7b7abff00acac4cc49a1087f47",
+   "bytes": 346666,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-037.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-038.webp",
+   "sha256": "6b62446d2f8fa59cce8db913c4d3dc40398d4ce4dd0a9555c766a01ba0b29da5",
+   "bytes": 456948,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-038.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-039.webp",
+   "sha256": "8533b734dafaa92cfec0bd4224a250c62064dc317dd59f7183d89e3c44fcbd0d",
+   "bytes": 489940,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-039.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-040.webp",
+   "sha256": "c443df9d1ec65bd1f7d855fc76d77e014dd26fb5bc238edadca1b3be80e2b69a",
+   "bytes": 308028,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-040.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-041.webp",
+   "sha256": "d55e68793be3a3f23248d39d4359d231cdb913924e826706f22712e9bee247b3",
+   "bytes": 358802,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-041.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-042.webp",
+   "sha256": "cab9e1286eede76521743dff7f8a4278558ec443c73c3dd260db7ad8a7f97a30",
+   "bytes": 494432,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-042.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-043.webp",
+   "sha256": "a37d8d06ebd6db3f6f802006a4992b6b5746fcb33e9d876cbfd39fcc3d38a614",
+   "bytes": 464510,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-043.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-044.webp",
+   "sha256": "60d456d2cfc16de747ac1bea2eef026e681a7936f36662410599563ad3dec874",
+   "bytes": 641814,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-044.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-045.webp",
+   "sha256": "c7e5791343ab2deaae9f135641c02a28d2001e6da6fc0396809138c1061551f4",
+   "bytes": 434654,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-045.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-046.webp",
+   "sha256": "c32288604fb109174761a7be1fa34dafab8e15e41f249b46b2b9d1bd63ccbd27",
+   "bytes": 524930,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-046.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-047.webp",
+   "sha256": "bb4f86d9e46f52e08dfd140a074baf3251b18037ef5f54f342d150fc2ebcd583",
+   "bytes": 535302,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-047.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-048.webp",
+   "sha256": "cc2ca48ea19c05b2e18765c189b5d5a5f811bb600f9912191d4f998165ad367e",
+   "bytes": 448318,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-048.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-049.webp",
+   "sha256": "069b7aa343ba25047afc155b19f4230bf2d40abba6b2f10552a104db746aa9c1",
+   "bytes": 441070,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-049.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-050.webp",
+   "sha256": "3d0ba717ad1c95b61c1e78b3b0b2bdb260b050dc08a97a27f63461138bc293fd",
+   "bytes": 511876,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-050.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-051.webp",
+   "sha256": "3123e0a000140b6c7a537e2ad29ce77e1732d33ef3c041ba2929f59fc5901bc8",
+   "bytes": 541212,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-051.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-052.webp",
+   "sha256": "d8a781b949afd2810a401f55d085ad9bb697cb1432407e34d8944568bea4bdd6",
+   "bytes": 433630,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-052.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-053.webp",
+   "sha256": "c9e33e695d6631569b8e51113a98c34abdeaecb40246ac61e955135b37a6b9f7",
+   "bytes": 239418,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-053.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-054.webp",
+   "sha256": "88995f93fd768cb8a7df89e76fdf6ad7725d5339e469dbcd7d91b6365020d8ae",
+   "bytes": 366926,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-054.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-055.webp",
+   "sha256": "6443c184ed77ea2594e7ab597deac41a60189dcee0896ea95ce5cf09f47ed324",
+   "bytes": 427840,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-055.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-056.webp",
+   "sha256": "9438f172c72f493ce5336aa15ca961a7fe7e8916d02bfc5f4f273c2e315f1a28",
+   "bytes": 492380,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-056.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-057.webp",
+   "sha256": "2d4de46305b07d9ce4c1124b19e8eba8197e8157f5361cb7c523186e5d49c512",
+   "bytes": 625030,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-057.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-058.webp",
+   "sha256": "03991f4d081551446c6b33fd2fd6bd28c4127d23462049c1af874f1192be5fe5",
+   "bytes": 530008,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-058.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-059.webp",
+   "sha256": "a8a2ce13f91c58e033fdbb29ae2105618b3074bec6190fd7e396482bdc0eac7d",
+   "bytes": 292624,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-059.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-060.webp",
+   "sha256": "87db29b779450fcdac84729ddff89f4c7f6248106ba8f226ad36b4389d1a29a6",
+   "bytes": 343842,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-060.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-061.webp",
+   "sha256": "cf9c032453ecee118d535e0de29af788855cbd9f05ac5e29f28ac3b17a0fad60",
+   "bytes": 402418,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-061.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-062.webp",
+   "sha256": "fe03549ac16c3d6b6a788c8dcbdf6baf320b38a4d275d9012e96808002d51a49",
+   "bytes": 464344,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-062.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-063.webp",
+   "sha256": "96942ccf9b25cf47700dec0f6547332181033efed4c5eda4f9b5a184b374321b",
+   "bytes": 461524,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-063.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-064.webp",
+   "sha256": "939703678b14e0fc5bef6aeaafb6bddcc520e12c6d535a328f71d9e8da20b423",
+   "bytes": 641920,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-064.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-065.webp",
+   "sha256": "bd41b4be690a675fdfba02e19e4fb2035be63c8c2e2afad02273a9509d082880",
+   "bytes": 276630,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-065.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-066.webp",
+   "sha256": "038feda63818075b5cc0138d6a86bad35ca3e216cd7de03ad267e4d0c4ff04bc",
+   "bytes": 426828,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-066.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-067.webp",
+   "sha256": "48a04281f2c051d2efdcbfa529ce983f48e93442b1f2357e352b013bd538e0a8",
+   "bytes": 465350,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-067.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-068.webp",
+   "sha256": "eaf9cd2cb2c1f0357c094483a1908ee364b7240b6a30a780243d8ab0fe60434e",
+   "bytes": 454856,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-068.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-069.webp",
+   "sha256": "0cc23ed75822940152cda82b64c19a6ca4868d4cecb32e59c1c75563248d6758",
+   "bytes": 573954,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-069.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-070.webp",
+   "sha256": "4b795442e8dad87d0d8192104d13d1e9db4459dbf8414ff6f21fac5cf1a61592",
+   "bytes": 528938,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-070.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-071.webp",
+   "sha256": "cb388b8b8ce9d88892626719676e7765cc35a1bfbbabe712a3ceab3b6bb9e648",
+   "bytes": 366916,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-071.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-072.webp",
+   "sha256": "be91c107d42129fe6d9ec8f78baaef8e21b8691dfbcd8a7187f4dd986343018b",
+   "bytes": 570388,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-072.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-073.webp",
+   "sha256": "dcac9624e98265654afa8f7850697d499f884edd7505e2c42df9617cdeb7ec99",
+   "bytes": 446824,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-073.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-074.webp",
+   "sha256": "ccf3dc93fc7c9353de919d339816f26d35dcce4d84e1827e5616d4aef9b41e1c",
+   "bytes": 510542,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-074.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-075.webp",
+   "sha256": "149d9783f620c458234f84f38c78a29d242e9e99a59de2fb5586b71373e1f708",
+   "bytes": 448102,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-075.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-076.webp",
+   "sha256": "9b14eadc72fc356936fea28d72b5896d0f676ceadee43f556fe66bf08e9af9b5",
+   "bytes": 433972,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-076.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-077.webp",
+   "sha256": "997798e3d3a4884e1dd7c5017579dee8fc6a1ad879e93a2739be69c7c1d63d48",
+   "bytes": 505500,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-077.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-078.webp",
+   "sha256": "5306937266899471029215021787efc3d36263eab7735404b2825c91483ba72b",
+   "bytes": 545606,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-078.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-079.webp",
+   "sha256": "1d73521fd592bf829ebba676b0945ab4503d75106ad1a3aba382fa5f4c954c2f",
+   "bytes": 594144,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-079.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-080.webp",
+   "sha256": "15566fe71e360b06b04957a022ed114852c3b354219c56040c69d773a7bc483a",
+   "bytes": 566838,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-080.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-081.webp",
+   "sha256": "563a3b61ae95e85c8db2eb9e963af92b139e830380af274dbfc3052b266ab34b",
+   "bytes": 604206,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-081.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-082.webp",
+   "sha256": "5cee318e36b3632492a678a5de81db913f0777adea4ee15bc27487fa76a9b81d",
+   "bytes": 588262,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-082.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-083.webp",
+   "sha256": "771421efdb12c9a45df342ad249973d46000e012eef1ddc602aca771be1ee4e3",
+   "bytes": 484514,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-083.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-084.webp",
+   "sha256": "4839ef914f34391e7491d5aaf6a3ea598f7ca8d48fb862db55bc95ac918a5641",
+   "bytes": 668912,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-084.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-085.webp",
+   "sha256": "7e2a8780b08b8c4e3f2412963484968918a1defc8d60c0a7cb72448f8471f69d",
+   "bytes": 531270,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-085.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-086.webp",
+   "sha256": "28843ce9806360c707d5e6c7d82798298bdc4c750023cae600b1455c4303bdd1",
+   "bytes": 339308,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-086.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-087.webp",
+   "sha256": "69bd752e8114562db4509b129ef8d6cf7727ec2ea95d726d0ef856c01551a8d7",
+   "bytes": 519340,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-087.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-088.webp",
+   "sha256": "86e5a6029ec0e1c14174cf014592d4b9e3918551014ef2235c8bf8799486674d",
+   "bytes": 495384,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-088.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-089.webp",
+   "sha256": "9fb429176976de981583d29c03968211cd75f11957d3be13ff628bc0dae34fc2",
+   "bytes": 407982,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-089.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-090.webp",
+   "sha256": "2d36c5c43f466c0d0e7a728d03c758f4a46de0150d8e4ccbd32d282d1a964e00",
+   "bytes": 346374,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-090.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-091.webp",
+   "sha256": "f60295f22800e9e091626fc9017ae6211d1b7cb16ed295aa261cf734b5693466",
+   "bytes": 422472,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-091.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-092.webp",
+   "sha256": "6f2c5856f60352c17b4e220300110db2f96c51458338343154722a25ea4f9c88",
+   "bytes": 462740,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-092.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-093.webp",
+   "sha256": "7ede2c3e1e2a4827e0c3f2dc31d68717f42ca9570ff32ab9cec404b0fa95b5e4",
+   "bytes": 349234,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-093.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-094.webp",
+   "sha256": "533e954a8c6869f76d92f57a5a2d0a0aeeae598d104039e10ac866788ce27558",
+   "bytes": 332250,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-094.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-095.webp",
+   "sha256": "4de35302c88f599ee7a29b21e835ffeca1703c30713e70f89b653af511b585bd",
+   "bytes": 498600,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-095.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-096.webp",
+   "sha256": "ddac331aad411062152f17a0a8dcbbc1c09af2d195629ef22bca2ac52e5af2f8",
+   "bytes": 472616,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-096.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-097.webp",
+   "sha256": "d409c92f0cf02cccd061df603e23c73f7c149535ce1758d3ec54227554853052",
+   "bytes": 369094,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-097.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-098.webp",
+   "sha256": "c80a18f29a685f9a5d29fcf22eb9749e8eed083bc0dc7e6ae05bf6067dc91f58",
+   "bytes": 488766,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-098.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-099.webp",
+   "sha256": "196f22b5bee7d344edca05301e683e0ab4e207fb0b257e0dc96c1706392e6a26",
+   "bytes": 520200,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-099.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-100.webp",
+   "sha256": "7eda0cea3d2853ae1913298672e952925cb34cecd209d9e9fb4e6d8fb5ad37b4",
+   "bytes": 412138,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-100.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-101.webp",
+   "sha256": "957c72245dd7aec0e8b28c33feeaf0f68cee179045f122f37fb949f2302e0cb4",
+   "bytes": 562296,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-101.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-102.webp",
+   "sha256": "102b0328dc02e44c312b86b7790a8b31e5b398646ad63a4f6de39f97eb62a077",
+   "bytes": 402260,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-102.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-103.webp",
+   "sha256": "09e480bc3c2a9381369cb1e01dfaed4c3ea15f73655f53b165b1aa2b468e0e36",
+   "bytes": 355032,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-103.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-104.webp",
+   "sha256": "7070ab65b840b160a3a3a3dbcf78b76822f582e0407832bcf9689e46fa54ac25",
+   "bytes": 357134,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-104.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-105.webp",
+   "sha256": "1f0c1d09e50a86e0aae48d46afd8524307839c1227be0cfc1b4a0047efaf5d6f",
+   "bytes": 338890,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-105.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-106.webp",
+   "sha256": "f651af79d8308d7c8304610ce8e72822003aa7aa11b8fb2e461921bfcf5d5552",
+   "bytes": 366218,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-106.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-107.webp",
+   "sha256": "061743421d4e8c7e66a2254ec5abb5a470e1c8d159b9cce3fa32b540cf044126",
+   "bytes": 281046,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-107.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-108.webp",
+   "sha256": "ff4b8c292c8200229e21fe98df9635a61fd43a632cae01749f8142da948569b5",
+   "bytes": 469810,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-108.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-109.webp",
+   "sha256": "d545f9691ae2b8df1fabb0045836a2f63cfb202b61673dd32aa8bcacca52e722",
+   "bytes": 389290,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-109.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-110.webp",
+   "sha256": "3d42dfd22022c273386022b612103b2f48f0f16a608d8c50470393bb3e72d3e6",
+   "bytes": 430026,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-110.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-111.webp",
+   "sha256": "87614fe12d47ed3ec1f4a489198bbbb3421f20887499f905358413f291a4c3e1",
+   "bytes": 455356,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-111.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-112.webp",
+   "sha256": "8808e95338c345bdf076eb9394d9a64d291a3fc82ebac65e94d75b1ca90e7e46",
+   "bytes": 296570,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-112.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-113.webp",
+   "sha256": "39c374d39a8fba94d4edef2c9b1fd81943bd3d6940a6ebbbb361c7f637782989",
+   "bytes": 295364,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-113.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-114.webp",
+   "sha256": "fd2d0ab47e7d77d50911cf1ef422940abb76f46fbf3c8c535654a2cdbb883398",
+   "bytes": 506362,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-114.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-115.webp",
+   "sha256": "52510c2c9ee80709206e3d9c25ff099eb69dbc6fd40b3b2177bf708717f0095d",
+   "bytes": 545492,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-115.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-116.webp",
+   "sha256": "c456fca57bf2077826ae25ad0d3b0be97535d5468ff59fdc6890be2a043b8087",
+   "bytes": 449388,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-116.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-117.webp",
+   "sha256": "d6acdf4a89fa214be65ccecc5dca9f0009938503f5593002fff5cf8da6328fcb",
+   "bytes": 472320,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-117.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-118.webp",
+   "sha256": "700203badc5753ee9f32e5142ba80e3abdd015b230db650d30b0f542295fd449",
+   "bytes": 417608,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-118.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-119.webp",
+   "sha256": "168f88db17928a2db1f82f8bd5133d4697a0fd7d518f212a66dc860a17ae20be",
+   "bytes": 488518,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-119.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-120.webp",
+   "sha256": "7d9165f73f5a3453f618babd5bd9f21cb22ac3b0e53fcd09c202344099f3e50b",
+   "bytes": 618976,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-120.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-121.webp",
+   "sha256": "0de4c0707781f2f4f4b93727ee8aecd6daafea850508e419ebba441ef972888c",
+   "bytes": 657110,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-121.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-122.webp",
+   "sha256": "5511ae1d21e28faed77c0a964dfee4505b9e0c4dde2ce5caf15b34b8b12ac6e4",
+   "bytes": 442642,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-122.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-123.webp",
+   "sha256": "3f14962d6c46b5cbeff10999a0969e16bbbe03d0145d2dc4e50a08d8f6614fd8",
+   "bytes": 491870,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-123.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-124.webp",
+   "sha256": "50c6d1dec4cd72c0f08716e7b8f7a86397b7418599135533b020049e4fdc6578",
+   "bytes": 406488,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-124.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-125.webp",
+   "sha256": "62bb3a3dca52d5b90b82ce4d2bd9d81801a7e759374c9c932cf30744fc6f042f",
+   "bytes": 459484,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-125.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-126.webp",
+   "sha256": "2e2f5df67201b9311871c6dba0ab46d2abe0abe818da32a43200f583f8d4eb4f",
+   "bytes": 487114,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-126.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-127.webp",
+   "sha256": "e6a42bc4054f95cf023dd0283e3f4d81ac55757108a81947e7df71a1e2fe6c76",
+   "bytes": 527900,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-127.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-128.webp",
+   "sha256": "62f99e0a49c54b153346acb8d4921941e28d8141feb1aeddf8e2e27ae0c9b4d9",
+   "bytes": 516940,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-128.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-129.webp",
+   "sha256": "fa97a8e30a39ea32170b72af235687a80940359230f80bb20e55638c86803b34",
+   "bytes": 270968,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-129.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-130.webp",
+   "sha256": "b495ade06eaf405cc94232af7e0fbca0e1cf2c66ae2cffb36de99e4c4393eb8f",
+   "bytes": 379664,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-130.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-131.webp",
+   "sha256": "feca7fdfd10cf4d2b248ffdc154361d2ee38e602c5d72561d0759245baaac799",
+   "bytes": 393760,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-131.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-132.webp",
+   "sha256": "d031f4f4b625fa0ac6063f0ad228f4ad8aac0677f3ec6f386385fad6fd40590f",
+   "bytes": 557152,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-132.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-133.webp",
+   "sha256": "d16f31def9498f713662e6f2e017ca6197ab15f40c76f37b2195c1ef17d5a34b",
+   "bytes": 469602,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-133.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-134.webp",
+   "sha256": "0dc1e9ca9075a62a6e8b364f15f51f6759d9412b7f789d26de8d01a1fbdb5057",
+   "bytes": 449092,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-134.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-135.webp",
+   "sha256": "c31f881d8aa9aebaa5ade957242623ceea21d1ab82b56ed70e5a71756e99af13",
+   "bytes": 467214,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-135.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-136.webp",
+   "sha256": "4177c13356437a009d226755a518d74db59feafd797fc0e5a4341e13ef496cfd",
+   "bytes": 356274,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-136.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-137.webp",
+   "sha256": "034d8fbd68b274db080e77b6b898d683003bca2fc59d140f9674b2716423289b",
+   "bytes": 381994,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-137.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-138.webp",
+   "sha256": "882a63976f70df5af873680e9a2d5f7674ff3f621c45d7f6ebbb4e3310088e34",
+   "bytes": 643466,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-138.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-139.webp",
+   "sha256": "9c7cf3857ad0c427ffa8824424426c0d791bdc26ec4b936d6e1a9631c07489d2",
+   "bytes": 613848,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-139.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-140.webp",
+   "sha256": "31de94160e9e8b0ed947082aa1d58e4fcdc37a5522ee6d1f9857abd6a11de823",
+   "bytes": 407798,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-140.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-141.webp",
+   "sha256": "d8a842db938389135602c4cd44e4bfcd698089ec7f89eb34d2cdbe25f8c4041a",
+   "bytes": 487588,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-141.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-142.webp",
+   "sha256": "0a12d7ac59372f927cd3ea8ab1638b5ad07f3b0ddb21a034142da16a4b70062f",
+   "bytes": 465948,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-142.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-143.webp",
+   "sha256": "4479ca12fbec0402bdacb2c1f1a064a1f8542a4dea4b4d5d2d6d7aaf107ef487",
+   "bytes": 495372,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-143.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-144.webp",
+   "sha256": "b052ca55f78d0f1cb261c0936421c9172520acbf38844ed1d7974a18bec59086",
+   "bytes": 440754,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-144.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-145.webp",
+   "sha256": "18ee30f7e024b127b0e7b4babd0c76b9177523e174b057dcb29e790a026ec566",
+   "bytes": 499972,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-145.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-146.webp",
+   "sha256": "6a05d65480501def0694d2353c695a523896cbaf722605eab68bcd9752978459",
+   "bytes": 479896,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-146.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-147.webp",
+   "sha256": "49dff3b87d342e77306cde844e70510a8240f2f234e2be6686a4257d5480b67f",
+   "bytes": 492574,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-147.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-148.webp",
+   "sha256": "315922884607b0f261008665fd7dd4eb7943ff5e571202debcbfcaee6c786d4d",
+   "bytes": 446412,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-148.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-149.webp",
+   "sha256": "920e9dad6ee560fe70ec3e1185a6b5961626516eb02a6bdcbc3b57ea04cdc693",
+   "bytes": 471372,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-149.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-150.webp",
+   "sha256": "efb8b5000f43990bc8f68bda20403caa2e5f5cf777efe3ca3320accccc4e5ffe",
+   "bytes": 435800,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-150.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-151.webp",
+   "sha256": "47003ad824a4bb3f178c47d26164cad0089745eab4901dbf01a10a2e02f385be",
+   "bytes": 540894,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-151.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-152.webp",
+   "sha256": "a06291e43360c259b036500f690f0dcdc0ab0ad387a00f2637d05cfa61546ed8",
+   "bytes": 457852,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-152.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-153.webp",
+   "sha256": "aa5e397009a6342f3efe5926f251cdee19df774c8c53ed1e66b5203972750c17",
+   "bytes": 444368,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-153.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-154.webp",
+   "sha256": "442f860b35789c64e730907694c1e21193c15a0b62f3274f02572c9078450888",
+   "bytes": 442522,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-154.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-155.webp",
+   "sha256": "8cc97cda81c09cdb93f960f62ef2c859e7223e7d06c7e7515ba4ee4facc57c38",
+   "bytes": 490322,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-155.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-156.webp",
+   "sha256": "c1c31d1c95536f239e9d86afaec18ecd1a534e590357c17d34fa955d56c0294c",
+   "bytes": 472550,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-156.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-157.webp",
+   "sha256": "1c0ff32c12f37aa86b4cfbb90c56910ce50febc81e6fdbd51cbe15f2b67c8c29",
+   "bytes": 452848,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-157.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-158.webp",
+   "sha256": "7592d8ec3f2f28015550d18e9f29520bacc750a5129fd755d1eb1a00ac556912",
+   "bytes": 479590,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-158.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-159.webp",
+   "sha256": "c35e2eea3f61fe14fb218268e959608fe78bbdc1ae3107a501b528e3996e984d",
+   "bytes": 496050,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-159.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-160.webp",
+   "sha256": "23fde7084c1b8617ec551594d2b7c428a33259649788f657f2b2831627f8e8ca",
+   "bytes": 450006,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-160.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-161.webp",
+   "sha256": "23f320a055407921af88a9a817c9de9c60e8b26592d0a53d95b3975bfbae3f6e",
+   "bytes": 504210,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-161.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-162.webp",
+   "sha256": "9f163689ecde93816760eb1efaa579d14df255a8c3875056589568fcc46bb502",
+   "bytes": 528150,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-162.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-163.webp",
+   "sha256": "d81c656518429176cc30bbcdfb9a7270c1344f06b1c3efb13f4d0050c8ab805a",
+   "bytes": 521880,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-163.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-164.webp",
+   "sha256": "92f25d7bb5e041a2da5a22c7fd848d813fe32969831260127b5f07ddf1087ac3",
+   "bytes": 497262,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-164.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-165.webp",
+   "sha256": "bd3adf9e9d3eb7a0ae599e0e0df03ebd8dbdc8c4f5b08442258c298317f0f4fd",
+   "bytes": 428342,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-165.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-166.webp",
+   "sha256": "187b4fdfac3ead8895cd39816c543931cf0caff1176abbb28fba70a2919d7a8a",
+   "bytes": 503044,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-166.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-167.webp",
+   "sha256": "52bcee5e30e5072c6c60eb303afaa18d3a1443651cbb04d675ea4d349a038c6d",
+   "bytes": 461524,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-167.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-168.webp",
+   "sha256": "71bfdcc00431776f49396caf9488532e37479b9d6646eb4dbe9dfea3ee184a78",
+   "bytes": 472240,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-168.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-169.webp",
+   "sha256": "d15d8614f2087b581d910b7c2bfcae14a0885e746aaff357113c5b9d72bcf6cb",
+   "bytes": 420402,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-169.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-170.webp",
+   "sha256": "85d6180810de0c33bf8073d97175a46666c07910be652192d715dffef379793e",
+   "bytes": 437002,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-170.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-171.webp",
+   "sha256": "575f64c9d60538048b25939f3933e083bef418b31863dfd7d81f869108744217",
+   "bytes": 525384,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-171.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-172.webp",
+   "sha256": "289b19e42b8f7af80be9013c946dffad9207fcff9b62860512a4c97d9c0daecc",
+   "bytes": 520028,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-172.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-173.webp",
+   "sha256": "6aa6e9d5cf4f2f0075c7443001eda426c5df7d0ed4c72d4347b970e590c78065",
+   "bytes": 495562,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-173.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-174.webp",
+   "sha256": "8165b34e61f185b4f1c2749bdc598600465ac905dfc0d25bdf9b089a87d999ba",
+   "bytes": 506716,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-174.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-175.webp",
+   "sha256": "290a7c1cd59048c9edac72c8fc1bce03cafa797b0211d8c665b6ec62de0b9c26",
+   "bytes": 504978,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-175.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-176.webp",
+   "sha256": "7f21aa934c73d2a1c327f3f5ff385517f8d28b0e0c93a4fed6808f9a0238fe0d",
+   "bytes": 548170,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-176.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-177.webp",
+   "sha256": "acc925025662b4c17d7f28d1c9f6086afaac47096a8f3a57939b7edffe2cf708",
+   "bytes": 497840,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-177.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-178.webp",
+   "sha256": "09f2e9627825abaa0f83facc7b8dd3d4dc2e7571a4f3193051fec79f74414010",
+   "bytes": 493210,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-178.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-179.webp",
+   "sha256": "29f18fe35fea2c7fa5b0b702266954c9f1e16a51eac466edd9f4c21ca8f50010",
+   "bytes": 498838,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-179.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-180.webp",
+   "sha256": "8870268bf25409354fcaaae5447567f4b2078800c68f5f913ce03e303946a9ac",
+   "bytes": 431346,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-180.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-181.webp",
+   "sha256": "ece2e1d296df6978354e06695ee25cb72c31a9fe457292531f25d749b752732a",
+   "bytes": 467328,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-181.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-182.webp",
+   "sha256": "9237bcb8022a51c9391e4caf28448417bf7cdd7bd9ecb6413c3513249093d96d",
+   "bytes": 506974,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-182.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-183.webp",
+   "sha256": "5a58bb731d8f9a908bfe0d0a5c77dbe64342937d2d4e2d5f5884f5f09c81ab0f",
+   "bytes": 485432,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-183.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-184.webp",
+   "sha256": "1ff9397976bec6f24042539ced874964da13c3b0e8e26b40d25d2397a7eb1a8c",
+   "bytes": 535502,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-184.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-185.webp",
+   "sha256": "efa308cab794ed10993e9fc29807143324c845d800e6250e34247e001710f08d",
+   "bytes": 499628,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-185.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-186.webp",
+   "sha256": "0104804d8a13c5a8e34d08480e8ae9f8aec30472ce1926115b369530ac72e422",
+   "bytes": 623730,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-186.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-187.webp",
+   "sha256": "cf2ed623982a3a1601717a107e653b7a243ef519ef9954dcc18ad2af5301d136",
+   "bytes": 484276,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-187.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-188.webp",
+   "sha256": "d86014f7d349bb9c6928c9f62c112f3f36bf8e2b7e0ae26c79324f0348b5a196",
+   "bytes": 332750,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-188.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-189.webp",
+   "sha256": "d60d18819737e422989ab65f780a496639f4674817571c56fca35308ad9ad99e",
+   "bytes": 477984,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-189.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-190.webp",
+   "sha256": "2f1d4b3e034f5385937ec0f3c39dce97c9581398eca05873a95bc59b3523ff1f",
+   "bytes": 503276,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-190.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-191.webp",
+   "sha256": "e52881d20f9a22ca6650543ec6ec0e89228c08545adf698923ce2a8899b2b7d4",
+   "bytes": 334684,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-191.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-192.webp",
+   "sha256": "c04259ccc2f0f19a32fb8f86e7d1b5a16a4d65dd95c3a21e1e5031f5b9cc0574",
+   "bytes": 435214,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-192.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-193.webp",
+   "sha256": "93cf654cbbc1cae0a67e3087e87c1ebadb63486970b0b4c7ab66e0f185d74dab",
+   "bytes": 326256,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-193.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-194.webp",
+   "sha256": "bceb14c3ccbc2aaffe36990dbc50b272bd45a1cf43818bbcf0a31de20db8868a",
+   "bytes": 516262,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-194.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-195.webp",
+   "sha256": "9091a6d049fa52eb7084d9e5fafeff65b9b683d8ae5f0df640c915543bbf0aab",
+   "bytes": 371010,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-195.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-196.webp",
+   "sha256": "c360985d69ec3982e28ff6aabc5a8423e4d98dc3603ce0cda7ff5efb0c3c29bb",
+   "bytes": 355604,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-196.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-197.webp",
+   "sha256": "f00c71afaa0ef0b9ed161e598007e37c07c0d3548b4c9757d14a1083835caba3",
+   "bytes": 400158,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-197.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-198.webp",
+   "sha256": "6e9a2fd29f1defc0424511792c009056ed0889600142fb00aad95248fe7a29fc",
+   "bytes": 507452,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-198.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-199.webp",
+   "sha256": "42078e032f86d35ce33aff07fc5cfb94ad34726df831255998cc570af856bdc3",
+   "bytes": 426778,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-199.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-200.webp",
+   "sha256": "d78a323826184ca635b3766985924ec9f9698e2d143175747d8ffe978790b6b7",
+   "bytes": 433442,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-200.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-201.webp",
+   "sha256": "9a685d05308acf7db6f282a087fe4c65e182e6e806539351d61611b54b11be80",
+   "bytes": 407572,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-201.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-202.webp",
+   "sha256": "d9234f2bf0871305f213fe2e854da36a09518aadd8d98e252abe287fa1a334fb",
+   "bytes": 625780,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-202.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-203.webp",
+   "sha256": "0435af78232416253c9ca9a8f42180f630a43c00e7c0145de3e26b97cd237f50",
+   "bytes": 534464,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-203.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-204.webp",
+   "sha256": "58786fbb91a2e54bee1801d05fb19db605c2f05856d831026fe6c2993a04cc3f",
+   "bytes": 565566,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-204.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-205.webp",
+   "sha256": "77b31b966a60a19b132cb016dcbf04c3825088ee32eedd198fe522e766381ad5",
+   "bytes": 507508,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-205.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-206.webp",
+   "sha256": "8917827e9594135b95bf497f8da5f51131a7447c0f3e155487101570a7109de9",
+   "bytes": 403296,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-206.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-207.webp",
+   "sha256": "095dd9b5fff05a26f1cebb703e2db83eb36aa14db7c5c767c3e6c9e2f22feaeb",
+   "bytes": 629996,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-207.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-208.webp",
+   "sha256": "cd70c89d9bf32b50a322ec3b02936a7be265d3ee5198c6f482b857d99e7dfaa6",
+   "bytes": 462192,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-208.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-209.webp",
+   "sha256": "03ec9e42825899fb68d5047d365f658d1f053ed3e5e3e959c5178d221cc1c10c",
+   "bytes": 494356,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-209.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-210.webp",
+   "sha256": "9a3e754ebe2b3f3782628d953c6c7872de8d3899c05940671a14e11273e5629f",
+   "bytes": 524150,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-210.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-211.webp",
+   "sha256": "587767e9060651ec25fe4e0addd59f0fab24eafd4a7da7f634d78ad58c36f942",
+   "bytes": 586506,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-211.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-212.webp",
+   "sha256": "10f09df77811278790185287189eeec8c922117c495ccfb0a04044ed2f5420b5",
+   "bytes": 472286,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-212.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-213.webp",
+   "sha256": "6d7e39a13a8ac0b01da0a36e1957892c494bafa55aea096d9467c61abd9d6f71",
+   "bytes": 559752,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-213.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-214.webp",
+   "sha256": "cf34964560c89faafdc26afe2869a803e9671416de89a8f76b82134e318a3818",
+   "bytes": 433534,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-214.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-215.webp",
+   "sha256": "e55bb9cbc3d700263e1e07d7199b6d2c18eb555895d0d13acbc6e688de9f8772",
+   "bytes": 455542,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-215.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-216.webp",
+   "sha256": "f02b85171bd9119c03b05afb8d15a8a1d42a0f4253a0dd0aab8d8616863a3c71",
+   "bytes": 455146,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-216.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-217.webp",
+   "sha256": "014c261de8f016317ee55fa8a4a6f9df2f65488e7b6fa5e7cb93ec81d9791e53",
+   "bytes": 385350,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-217.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-218.webp",
+   "sha256": "2a98e6dac07769c9ed02a2bb3138a6a82344eadd6b0c2a56db29f581dbddb0ca",
+   "bytes": 439788,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-218.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-219.webp",
+   "sha256": "65494ff78fe18a5a6cbafc6672b2eb9e3d48d582efcf208acbe862c8e88cf81d",
+   "bytes": 492684,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-219.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-220.webp",
+   "sha256": "d25535d3df4117bfdd5a30422db2ab04d2bb03b05d15fbd22ed604f42693e1d1",
+   "bytes": 704440,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-220.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-221.webp",
+   "sha256": "8714a59fc018e802f88a63a2a02cf847ff06b65e8fd8a50494cd31e7cff1be32",
+   "bytes": 516550,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-221.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-222.webp",
+   "sha256": "c4e031ee249164d13fa34de50520f70d91b8a5314a1a5c51b1a5bab01c260dcf",
+   "bytes": 483370,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-222.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-223.webp",
+   "sha256": "03cdeebd99cfe2c3b87df20babfc43985b44e832ed234a588407378cc79bb139",
+   "bytes": 586746,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-223.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-224.webp",
+   "sha256": "3aac4cd1eeff84d3ccdd904d41646895167aa77ef950e37383df29b6d50e4354",
+   "bytes": 489668,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-224.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-225.webp",
+   "sha256": "a723470822f4cff592fc4e970d371216e78a771693f59e3584a62e657e3101b9",
+   "bytes": 431626,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-225.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-226.webp",
+   "sha256": "546ac3cdbe74628c55e7e011e27bee0a8852d60422a7fb2b52e2dc1a896cc377",
+   "bytes": 495868,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-226.webp",
+   "kind": "page"
+  },
+  {
+   "public": "images/published/bark-boat/r2/scene-227.webp",
+   "sha256": "068cbe7ac43c4b7e1230b1746c920c5588a97ee5e6deec2db726a0253ff4cb8b",
+   "bytes": 613534,
+   "source": "/var/tmp/bark-private-revision/images/bark-boat/scene-227.webp",
+   "kind": "page"
+  }
+ ]
+}

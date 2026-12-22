@@ -75,24 +75,24 @@
     return value === 1 || value === '1' ? 1 : value === 2 || value === '2' ? 2 : null;
   }
 
-  // «Кораблик из коры», family edition r1: Russian only, 215 reviewed pages plus the title cover.
+  // «Кораблик из коры», family edition 2: 227 reviewed pages plus the title cover, in en/es/ru.
   function completeBarkBoat(story) {
-    const base = 'images/published/bark-boat/r1/';
-    const ru = value => typeof value?.ru === 'string' && value.ru.trim();
-    if (story?.id !== 'bark-boat' || story.editionVersion !== 1 || String(story.languages) !== 'ru' || !ru(story.title) ||
-        story.cover?.ru !== base + 'title-ru.webp' || story.miniature !== base + 'miniature.webp' ||
-        !Array.isArray(story.scenes) || story.scenes.length !== 216 || !Array.isArray(story.spreads) || story.spreads.length !== 216 ||
-        !Array.isArray(story.sectionNav) || !story.sectionNav.every(item => ru(item.title) && Number.isInteger(item.startScene) &&
-          item.startScene > 0 && item.startScene < 216)) return false;
+    const base = 'images/published/bark-boat/r2/';
+    if (story?.id !== 'bark-boat' || story.editionVersion !== 2 || !localized(story.title) || !localized(story.cover) ||
+        !languages.every(lang => story.cover[lang] === base + 'title-' + lang + '.webp') || story.miniature !== base + 'miniature.webp' ||
+        !Array.isArray(story.scenes) || story.scenes.length !== 228 || !Array.isArray(story.spreads) || story.spreads.length !== 228 ||
+        !Array.isArray(story.sectionNav) || !story.sectionNav.every(item => localized(item.title) && Number.isInteger(item.startScene) &&
+          item.startScene > 0 && item.startScene < 228)) return false;
     return story.scenes.every((scene, index) => {
       const spread = story.spreads[index];
-      if (!scene || !ru(scene.alt) || !Array.isArray(scene.paragraphs?.ru) || !spread || spread.scenes?.length !== 1 || spread.scenes[0] !== index ||
-          !scene.paragraphs.ru.every(text => typeof text === 'string' && text.trim())) return false;
-      if (index === 0) return scene.id === 'bark-boat-title' && scene.role === 'title' && scene.image === story.cover.ru &&
-        scene.images?.ru === story.cover.ru && scene.paragraphs.ru.length === 0 && scene.width === 1024 && scene.height === 1536 &&
-        spread.style === 'cover' && spread.paper === 'portrait';
+      if (!scene || !localized(scene.alt) || !spread || spread.scenes?.length !== 1 || spread.scenes[0] !== index ||
+          !languages.every(lang => Array.isArray(scene.paragraphs?.[lang]) && scene.paragraphs[lang].every(text => typeof text === 'string' && text.trim()) &&
+            (index === 0 ? scene.paragraphs[lang].length === 0 : scene.paragraphs[lang].length > 0))) return false;
+      if (index === 0) return scene.id === 'bark-boat-title' && scene.role === 'title' && scene.image === story.cover.en &&
+        localized(scene.images) && languages.every(lang => scene.images[lang] === story.cover[lang]) &&
+        scene.width === 1024 && scene.height === 1536 && spread.style === 'cover' && spread.paper === 'portrait';
       const id = 'scene-' + String(index).padStart(3, '0');
-      return scene.id === id && scene.role === undefined && scene.image === base + id + '.webp' && scene.paragraphs.ru.length > 0 &&
+      return scene.id === id && scene.role === undefined && scene.image === base + id + '.webp' &&
         scene.width === 1536 && scene.height === 1024 && spread.style === 'elder' && spread.paper === 'landscape';
     });
   }
