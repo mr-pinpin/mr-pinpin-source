@@ -1,0 +1,1966 @@
+{
+  "schemaVersion": 1,
+  "approval": "Miguel #1628 (2026-12-22 00:07 ART)",
+  "basis": "private copy at commit 264bde0 (preview-release/private-revision/cleared.json)",
+  "text": {
+    "source": "story/revision/text.ru.md",
+    "sha256": "2d46005b7568bd636a866b5625f2cd859421eddc31bf88493a7227d1a88926a8",
+    "publicFile": "stories/bark-boat.json",
+    "note": "no jokes added; text exactly as in Miguel's private copy"
+  },
+  "heldRevisionsExcluded": {
+    "082": "3ea19efaddaf",
+    "084": "e3ab3e57bfce"
+  },
+  "covers": [
+    {
+      "public": "images/bark-boat/title-ru.webp",
+      "source": "art/final/cover/title-ru-v2.webp",
+      "sha256": "5d1531568f941905795fe7620ea09849bb4d9e195ed6f4feb12720bc53363c45",
+      "bytes": 592614
+    },
+    {
+      "public": "images/bark-boat/miniature.webp",
+      "source": "art/final/cover/miniature.webp",
+      "sha256": "84b7699c5e7a82c8a9e5a958d152521a40a39a1ea2942a37c792488e2654de1d",
+      "bytes": 64016
+    }
+  ],
+  "pages": [
+    {
+      "page": "001",
+      "kind": "new",
+      "admittedBy": "bark-review 214e598 + neon f8327ca",
+      "master": "masters/scene-001.png",
+      "masterSha256": "bcd6b11b98a359ddbfa5f312a042f6db41ead0c6775fd6c0966965a605ed6cfb",
+      "readingImage": "images/published/bark-boat/r1/scene-001.webp",
+      "readingSha256": "6503b8bad3245a988c2c199ba79fb8b65a3d44efb47615b42512d4a35055280f"
+    },
+    {
+      "page": "002",
+      "kind": "new",
+      "admittedBy": "bark-review a5653aa + neon eee933c",
+      "master": "masters/scene-002.png",
+      "masterSha256": "f0aabbddb0ed0ba7cc8d088c5754d07a1a0bf77e0422f26519ae126834e2bb5b",
+      "readingImage": "images/published/bark-boat/r1/scene-002.webp",
+      "readingSha256": "bbf616e81d49b73d8c4dbf4023df9edbc532789c5763b063129f84bd2045ebb6"
+    },
+    {
+      "page": "003",
+      "kind": "new",
+      "admittedBy": "bark-review 0aae634 + neon 5a0e92c",
+      "master": "masters/scene-003.png",
+      "masterSha256": "11ea47341549efcac3829300a741a5af63c8cad0bf197c2419ac26003ce0267f",
+      "readingImage": "images/published/bark-boat/r1/scene-003.webp",
+      "readingSha256": "a84b2360fe02538b439ff75545aff4277324a714a7bb407410f1ebf3a504eb04"
+    },
+    {
+      "page": "004",
+      "kind": "new",
+      "admittedBy": "bark-review fae1b8b + neon f476d80",
+      "master": "masters/scene-004.png",
+      "masterSha256": "6174b789b10ebce986a6e0c233335e9e0f388bdcfdcb0f7f03d5c7d8d1544be8",
+      "readingImage": "images/published/bark-boat/r1/scene-004.webp",
+      "readingSha256": "58749166e7cc94a22b8485436336c11e7cf8ed0a016f11b6606c04a4cb20dfc5"
+    },
+    {
+      "page": "005",
+      "kind": "new",
+      "admittedBy": "bark-review 991decc + neon f872a6e",
+      "master": "masters/scene-005.png",
+      "masterSha256": "0a480b29b801e101143104471ac329bbdc814d09fab53e4a10a6ee9078fc7a82",
+      "readingImage": "images/published/bark-boat/r1/scene-005.webp",
+      "readingSha256": "6c4816aff1a93931c426d9071f7d4237b28e5c94e1df92091b61e82c8d8dd43f"
+    },
+    {
+      "page": "006",
+      "kind": "new",
+      "admittedBy": "bark-review ec9e8ca + neon 13a9214",
+      "master": "masters/scene-006.png",
+      "masterSha256": "1ea611cf90fcfff80e2b056919472e51b47e0bbee8f786cb1e870c62ee756769",
+      "readingImage": "images/published/bark-boat/r1/scene-006.webp",
+      "readingSha256": "5ba8c2741acb2a6559c9a80a708358f8558c3d3904c6982736a3b38d81a1f298"
+    },
+    {
+      "page": "007",
+      "kind": "new",
+      "admittedBy": "bark-review 08393e5 + neon 1948c25",
+      "master": "masters/scene-007.png",
+      "masterSha256": "f0cbf2ae2a5c6af3f543cee24c3f6ded7a2c1af844f90f057286816073970551",
+      "readingImage": "images/published/bark-boat/r1/scene-007.webp",
+      "readingSha256": "b7185c7b7cb18f6c6fddd8d00ae4e2b920ca7053a3f168a3d871ff1039df8936"
+    },
+    {
+      "page": "008",
+      "kind": "new",
+      "admittedBy": "bark-review 2a8f182 + neon ebfef01",
+      "master": "masters/scene-008.png",
+      "masterSha256": "d7c10639a623431556e5bf0f4fab1f1d4ed5ce597cae0c28878ef83549499f54",
+      "readingImage": "images/published/bark-boat/r1/scene-008.webp",
+      "readingSha256": "8b03f07faec406b1b37f1993209e4a073db6074b07adcf9b08be2e3b81e10722"
+    },
+    {
+      "page": "009",
+      "kind": "new",
+      "admittedBy": "bark-review e25ed78 + neon 92c231b",
+      "master": "masters/scene-009.png",
+      "masterSha256": "3da0d27ba02c5425d8e2b8a841fec53b26cb46c56a9087d370b341f922eb322f",
+      "readingImage": "images/published/bark-boat/r1/scene-009.webp",
+      "readingSha256": "94e8e7ab892d27d9f663f3c008b20f0fde4ef917198696318f965a3d3df54963"
+    },
+    {
+      "page": "010",
+      "kind": "new",
+      "admittedBy": "bark-review 1c7d5e5 + neon 21166b5",
+      "master": "masters/scene-010.png",
+      "masterSha256": "6d5ea437ad10ac02d6abd358d29349ee5f7886fc591195d1c5e70b5027387fec",
+      "readingImage": "images/published/bark-boat/r1/scene-010.webp",
+      "readingSha256": "c5b5ff38563c9e826956aaa9005e1c4305fa3f1aa63e7d7e1f5247e5a633c784"
+    },
+    {
+      "page": "011",
+      "kind": "new",
+      "admittedBy": "bark-review 5faebcb + neon b1809d7",
+      "master": "masters/scene-011.png",
+      "masterSha256": "fcb089b6ae461bfaaba1ac8f43a9d747fb84a204e34c4107a0e3835e25f8a585",
+      "readingImage": "images/published/bark-boat/r1/scene-011.webp",
+      "readingSha256": "51e6e9050f75ce69d9f2bf8bbbc45b3a2b5dae97b56f56d4a48e4b3a40c948ff"
+    },
+    {
+      "page": "012",
+      "kind": "new",
+      "admittedBy": "bark-review 736bf4d + neon d5a44ec",
+      "master": "masters/scene-012.png",
+      "masterSha256": "728d6fa8eecb954e0d80b27af2d48cc3bc227a8af6b269c9ec492a2d37e7bfb5",
+      "readingImage": "images/published/bark-boat/r1/scene-012.webp",
+      "readingSha256": "524828ae8cf8fb99d26ea89edbd650094fd55b5f9c15bbb98875c93002892d91"
+    },
+    {
+      "page": "013",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon b1809d7",
+      "master": "masters/scene-013.png",
+      "masterSha256": "0609efc88892933cde01b977b0e41147f482dd19415b1dcff144970ac1599905",
+      "readingImage": "images/published/bark-boat/r1/scene-013.webp",
+      "readingSha256": "6425538979d22f5bef6acf0c70e60e8bade9d81091d470f24e0a09d8a8271019"
+    },
+    {
+      "page": "014",
+      "kind": "new",
+      "admittedBy": "bark-review 99ccdf5 + neon bc55f9f",
+      "master": "masters/scene-014.png",
+      "masterSha256": "4ec1decb7ab4cae67caa9feaef0afd29344ee971881441d8a5eab15110f6c70d",
+      "readingImage": "images/published/bark-boat/r1/scene-014.webp",
+      "readingSha256": "79d8c2a35c0b3a4ffd0ca82062b40058f4d8856ad02e59b1f80458d1dd499540"
+    },
+    {
+      "page": "015",
+      "kind": "new",
+      "admittedBy": "bark-review 8f2f459 + neon 12ec2ba",
+      "master": "masters/scene-015.png",
+      "masterSha256": "dd7df330fb36c434fcdce58ba5d6af673ee0ff774713f92621fe4493dc2a1847",
+      "readingImage": "images/published/bark-boat/r1/scene-015.webp",
+      "readingSha256": "d298d84b1b5d960bbc5bf9881ef832ceb496c38c6bc97691b6186150d634abff"
+    },
+    {
+      "page": "016",
+      "kind": "new",
+      "admittedBy": "bark-review 432de53 + neon 13a3df0",
+      "master": "masters/scene-016.png",
+      "masterSha256": "207356c7180170b1a3759ac86e1fb646e0f2cb9ba6f5a893a85a4f1ba82f3ff9",
+      "readingImage": "images/published/bark-boat/r1/scene-016.webp",
+      "readingSha256": "78d7cd4c453367badfb7658e1ab95ece0f0944f1f0a4265440fb735d254ebe6e"
+    },
+    {
+      "page": "017",
+      "kind": "new",
+      "admittedBy": "bark-review 7d3763b + neon 46ac119",
+      "master": "masters/scene-017.png",
+      "masterSha256": "3a88a0d92f5f75c4b7dd473e6751c9fa726b3005ffbc8141d5af18f1f3c430ce",
+      "readingImage": "images/published/bark-boat/r1/scene-017.webp",
+      "readingSha256": "2e302b7c313464217369e8ae756f1c9a91a6063c387afae923c73055f1e14e34"
+    },
+    {
+      "page": "018",
+      "kind": "new",
+      "admittedBy": "bark-review ab09601 + neon cee8e90",
+      "master": "masters/scene-018.png",
+      "masterSha256": "4a39692e4fc7ad25a92eb72b16bfe4593672a11e612761fcd5ff01f840c94722",
+      "readingImage": "images/published/bark-boat/r1/scene-018.webp",
+      "readingSha256": "0990f952f498e7543253f7fb3f8c248c6d158c290c095eeb27443cbe09ab871f"
+    },
+    {
+      "page": "019",
+      "kind": "new",
+      "admittedBy": "bark-review 446dccf + neon bed494f",
+      "master": "masters/scene-019.png",
+      "masterSha256": "d1fa7a0153a5bbf35b0cabe992f33e531dd1cb5944666b540a5ce5bc28acb68a",
+      "readingImage": "images/published/bark-boat/r1/scene-019.webp",
+      "readingSha256": "76aa5cfacd5599aa140a0d7a3306f2c7851da53173a31a448481b44adecf2fe5"
+    },
+    {
+      "page": "020",
+      "kind": "new",
+      "admittedBy": "bark-review 799c9a0 + neon bca55af",
+      "master": "masters/scene-020.png",
+      "masterSha256": "ca1e7f47d481f300ed665a5a6cfc8d86d011bb30f8a060f9d3e6410af2cf182d",
+      "readingImage": "images/published/bark-boat/r1/scene-020.webp",
+      "readingSha256": "ebc51a3bb166d23cad9c4c621f8a6015fe2c1f5a5778256c91691a8fcb9e0148"
+    },
+    {
+      "page": "021",
+      "kind": "new",
+      "admittedBy": "bark-review b5b9d57 + neon bca55af",
+      "master": "masters/scene-021.png",
+      "masterSha256": "757cf068cf3c47e2af4f82a8a3a6fa7c387f6872571035c8327dc2034e90f2f8",
+      "readingImage": "images/published/bark-boat/r1/scene-021.webp",
+      "readingSha256": "8e8cac926f9f686d9bc443336e05ae0a5ff99bc205e4d92b9f5fc2e260e1b0f2"
+    },
+    {
+      "page": "022",
+      "kind": "new",
+      "admittedBy": "bark-review 834d302 + neon bca55af",
+      "master": "masters/scene-022.png",
+      "masterSha256": "2177dcf4aed3c9b66d4b13a175cd0d2babfab59676cb1615b102526f20a90226",
+      "readingImage": "images/published/bark-boat/r1/scene-022.webp",
+      "readingSha256": "6d5c83343e6aaafce8fc722959554004c98acb430f30500013c2768267d957fd"
+    },
+    {
+      "page": "023",
+      "kind": "new",
+      "admittedBy": "bark-review 0931158 + neon b40f707",
+      "master": "masters/scene-023.png",
+      "masterSha256": "116377d244a80e1213c8208edf15bdfe2393cbd348d96db35ca7335c19f89302",
+      "readingImage": "images/published/bark-boat/r1/scene-023.webp",
+      "readingSha256": "493ca8d97118b4c84fa13a046fb5fbdf80a1bcf7c146c707cfa4f4a2c59857d9"
+    },
+    {
+      "page": "024",
+      "kind": "new",
+      "admittedBy": "bark-review 0931158 + neon b40f707",
+      "master": "masters/scene-024.png",
+      "masterSha256": "f27b89ff95f5ec70c029f760569643d639c72401f8a4b1e2a698e4248562773a",
+      "readingImage": "images/published/bark-boat/r1/scene-024.webp",
+      "readingSha256": "6030f83a1a8944816fe36530ce346de6aed079bde3c15e473b0c314527bbe74e"
+    },
+    {
+      "page": "025",
+      "kind": "new",
+      "admittedBy": "bark-review ce09154 + neon 2013292",
+      "master": "masters/scene-025.png",
+      "masterSha256": "012b0aeb80b5f527d58a168d938b312fa26e3a5a4fdd11fda926f796c006ddb6",
+      "readingImage": "images/published/bark-boat/r1/scene-025.webp",
+      "readingSha256": "4f5003f772c18970fa6bbbc32da328870f0b49268acd986865e904df25951c2f"
+    },
+    {
+      "page": "026",
+      "kind": "new",
+      "admittedBy": "bark-review 298df44 + neon 2013292",
+      "master": "masters/scene-026.png",
+      "masterSha256": "5d34084ab6e54f4fa128d48e4c5e035de96895973ff36cf4fd8208105f1b29de",
+      "readingImage": "images/published/bark-boat/r1/scene-026.webp",
+      "readingSha256": "3623f74c33d6449c6c4034e0c1f62a3672175deea747210823d43f5160b0f788"
+    },
+    {
+      "page": "027",
+      "kind": "new",
+      "admittedBy": "bark-review ce09154 + neon 2013292",
+      "master": "masters/scene-027.png",
+      "masterSha256": "252fd03429d721bb9e25486c73f78e16ffa1d6252215f95e6248104231f5efc6",
+      "readingImage": "images/published/bark-boat/r1/scene-027.webp",
+      "readingSha256": "63291be2832bd779008a55443fa2728c8adbf8a53fd8978209849546341e7144"
+    },
+    {
+      "page": "028",
+      "kind": "new",
+      "admittedBy": "bark-review 298df44 + neon 2013292",
+      "master": "masters/scene-028.png",
+      "masterSha256": "71bf522a25dacab2ff5d37e86b5008fb3bd9d930326e01d3ebe3738cc36a7951",
+      "readingImage": "images/published/bark-boat/r1/scene-028.webp",
+      "readingSha256": "c28c216c380f5db716bdedfb2c098de0f192cdaa09ece7e2dfbc50c91bc8bd2c"
+    },
+    {
+      "page": "029",
+      "kind": "new",
+      "admittedBy": "bark-review 3700f04 + neon 2013292",
+      "master": "masters/scene-029.png",
+      "masterSha256": "48a9d721711dbb941dfd3edc840060fa177d107e6c6118410b122642cde1356a",
+      "readingImage": "images/published/bark-boat/r1/scene-029.webp",
+      "readingSha256": "e2e67e18c8f89516a297486eee7538db8bf5344a8364fa0b2ad52ef161f01ab5"
+    },
+    {
+      "page": "030",
+      "kind": "new",
+      "admittedBy": "bark-review 3700f04 + neon 2013292",
+      "master": "masters/scene-030.png",
+      "masterSha256": "20ba358c40183024de286b923fb07204742bd8dda682c52fa6d46a8abe3d19ce",
+      "readingImage": "images/published/bark-boat/r1/scene-030.webp",
+      "readingSha256": "90e8bc4c4cd8aa03ed3aeddbbd76ae0d2ae10e7793ffb0a5ecd510ee5d03ba2e"
+    },
+    {
+      "page": "031",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 001, carryover: both reviewers passed)",
+      "master": "masters/scene-031.png",
+      "masterSha256": "a4d21c00e8f1cc4041d300a6c964362efcab237f4989b9842aa64bf273813097",
+      "readingImage": "images/published/bark-boat/r1/scene-031.webp",
+      "readingSha256": "03437dac697f5deaef4eed751c1a223d506a5a0debdbf349919653544af0dc7b"
+    },
+    {
+      "page": "032",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 002, carryover: both reviewers passed)",
+      "master": "masters/scene-032.png",
+      "masterSha256": "7e2f699919a0e0f7b5271dd0a36ab2e5d44ed3769ce804be069c90500093a2bf",
+      "readingImage": "images/published/bark-boat/r1/scene-032.webp",
+      "readingSha256": "199bf64c8f72ecfe1daef4536badc0ea82f5885b7b5f396728a939ecc38d82c9"
+    },
+    {
+      "page": "033",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 003, carryover: both reviewers passed)",
+      "master": "masters/scene-033.png",
+      "masterSha256": "1fd99031a386aa9790b45d2b20941a9f488735f877648065040efacb36196ce6",
+      "readingImage": "images/published/bark-boat/r1/scene-033.webp",
+      "readingSha256": "35e0834484cc7e119ac8d67e3db8efb4b4c6273665e896491f31c93a6dc80cc6"
+    },
+    {
+      "page": "034",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 005, carryover: both reviewers passed)",
+      "master": "masters/scene-034.png",
+      "masterSha256": "bf58ca4db8642e11ef4d11c9fd9e853c9e1115965f37346f6535026d1ae803bc",
+      "readingImage": "images/published/bark-boat/r1/scene-034.webp",
+      "readingSha256": "a7c38502cebcf8a7f9d9f850a90c438b1421a5dab2f14af32ee253d1567c1835"
+    },
+    {
+      "page": "035",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 006, carryover: both reviewers passed)",
+      "master": "masters/scene-035.png",
+      "masterSha256": "efcdac4dcd2942e7588fdeaa7a7091dd54eace86f4249d3febbc7bc40a8bb089",
+      "readingImage": "images/published/bark-boat/r1/scene-035.webp",
+      "readingSha256": "bcb29d527a328812fe11297a1926b8111f08980836030f28dda448d4eba21804"
+    },
+    {
+      "page": "036",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 007, carryover: both reviewers passed)",
+      "master": "masters/scene-036.png",
+      "masterSha256": "a58a04d87a457cf239c9a8e79c4b73cba0a79020368b6471e0bf31a54848623a",
+      "readingImage": "images/published/bark-boat/r1/scene-036.webp",
+      "readingSha256": "eafdf86bab7841c29a8b16fc72a8727701473c56ce9f7d8e139c7c6690f98f60"
+    },
+    {
+      "page": "037",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 008, carryover: both reviewers passed)",
+      "master": "masters/scene-037.png",
+      "masterSha256": "30c9a4db85eb343e6d69f0a6167aecbaafed92d1987cbf43caba862e63401007",
+      "readingImage": "images/published/bark-boat/r1/scene-037.webp",
+      "readingSha256": "374b66c140417ec02d1dfd1c4633937ac2cc4e7b7abff00acac4cc49a1087f47"
+    },
+    {
+      "page": "038",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 009, carryover: both reviewers passed)",
+      "master": "masters/scene-038.png",
+      "masterSha256": "be442d6976a1263d4ecdff0659c12bd8082c0ba43a16e2efc54b0e29a4a77296",
+      "readingImage": "images/published/bark-boat/r1/scene-038.webp",
+      "readingSha256": "6b62446d2f8fa59cce8db913c4d3dc40398d4ce4dd0a9555c766a01ba0b29da5"
+    },
+    {
+      "page": "039",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 010, carryover: both reviewers passed)",
+      "master": "masters/scene-039.png",
+      "masterSha256": "a11ff60a09d0dc11b5ffeb144d004afe72a82757e3bf00d5b638cc8b89eb2095",
+      "readingImage": "images/published/bark-boat/r1/scene-039.webp",
+      "readingSha256": "8533b734dafaa92cfec0bd4224a250c62064dc317dd59f7183d89e3c44fcbd0d"
+    },
+    {
+      "page": "040",
+      "kind": "new",
+      "admittedBy": "bark-review 6e29c3f + neon 6a513d3",
+      "master": "masters/scene-040.png",
+      "masterSha256": "4aaaa17d554e2f7df2cbbe4f0bfe4b4078a8532c6b45375158a8094e7bde9216",
+      "readingImage": "images/published/bark-boat/r1/scene-040.webp",
+      "readingSha256": "c443df9d1ec65bd1f7d855fc76d77e014dd26fb5bc238edadca1b3be80e2b69a"
+    },
+    {
+      "page": "041",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 012, carryover: both reviewers passed)",
+      "master": "masters/scene-041.png",
+      "masterSha256": "2570f41a74084b945e50ded9fb2472ad0a970b6b5b9d9cf30b590e2803e37f4b",
+      "readingImage": "images/published/bark-boat/r1/scene-041.webp",
+      "readingSha256": "d55e68793be3a3f23248d39d4359d231cdb913924e826706f22712e9bee247b3"
+    },
+    {
+      "page": "042",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 013, carryover: both reviewers passed)",
+      "master": "masters/scene-042.png",
+      "masterSha256": "f868f9e944b29f371e8a5cd21c3705e3c6efac47a87b5e878af9e83e9477d0b3",
+      "readingImage": "images/published/bark-boat/r1/scene-042.webp",
+      "readingSha256": "cab9e1286eede76521743dff7f8a4278558ec443c73c3dd260db7ad8a7f97a30"
+    },
+    {
+      "page": "043",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 014, carryover: both reviewers passed)",
+      "master": "masters/scene-043.png",
+      "masterSha256": "9a0aa5e3aba15807b779eddad6b16180c94d01fd03dbfe4239627aa709662508",
+      "readingImage": "images/published/bark-boat/r1/scene-043.webp",
+      "readingSha256": "a37d8d06ebd6db3f6f802006a4992b6b5746fcb33e9d876cbfd39fcc3d38a614"
+    },
+    {
+      "page": "044",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 015, carryover: both reviewers passed)",
+      "master": "masters/scene-044.png",
+      "masterSha256": "a0aa1ccbe22e1d46be038a6909a60e0cf4295fddc5a67acefd432ed02708a795",
+      "readingImage": "images/published/bark-boat/r1/scene-044.webp",
+      "readingSha256": "60d456d2cfc16de747ac1bea2eef026e681a7936f36662410599563ad3dec874"
+    },
+    {
+      "page": "045",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 016, carryover: both reviewers passed)",
+      "master": "masters/scene-045.png",
+      "masterSha256": "dd22facced28c6761ec631799715dd1bae3c6be438ecfc0dbddad6060e069d47",
+      "readingImage": "images/published/bark-boat/r1/scene-045.webp",
+      "readingSha256": "c7e5791343ab2deaae9f135641c02a28d2001e6da6fc0396809138c1061551f4"
+    },
+    {
+      "page": "046",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 017, carryover: both reviewers passed)",
+      "master": "masters/scene-046.png",
+      "masterSha256": "07583948c054ff38314d56858c440bda5ad69074e56e0887a5e520a0b0b72aa4",
+      "readingImage": "images/published/bark-boat/r1/scene-046.webp",
+      "readingSha256": "c32288604fb109174761a7be1fa34dafab8e15e41f249b46b2b9d1bd63ccbd27"
+    },
+    {
+      "page": "047",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 018, carryover: both reviewers passed)",
+      "master": "masters/scene-047.png",
+      "masterSha256": "18233ff02d35028d82540d52b86430808c8708668778d43513146e01e7e548b3",
+      "readingImage": "images/published/bark-boat/r1/scene-047.webp",
+      "readingSha256": "92b7fc64904dda0258c8f378d5a9bcb9e3c56655101b8ffff12a25ad9dfa019b"
+    },
+    {
+      "page": "048",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 019, carryover: both reviewers passed)",
+      "master": "masters/scene-048.png",
+      "masterSha256": "db76262746ad33f788d9c24a69bfc6b915e04234aba19340c0920803458a4cf2",
+      "readingImage": "images/published/bark-boat/r1/scene-048.webp",
+      "readingSha256": "ad6b243dadde4d3e6c054c4d041dfff86d264c1972b103656dcb0a5e82ae516c"
+    },
+    {
+      "page": "049",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 020, carryover: both reviewers passed)",
+      "master": "masters/scene-049.png",
+      "masterSha256": "408b143d4c7fe296a712cd28f75c0832e7267b0eaa58466c058e276d13423923",
+      "readingImage": "images/published/bark-boat/r1/scene-049.webp",
+      "readingSha256": "47eb67348635be78759708695ab46df5877682455a7eb811e491fa59f696e9b1"
+    },
+    {
+      "page": "050",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 021, carryover: both reviewers passed)",
+      "master": "masters/scene-050.png",
+      "masterSha256": "b6690c1e8dff99ef5b0da1e4ec0a561eaa169c30acaa01826e22112d0906d070",
+      "readingImage": "images/published/bark-boat/r1/scene-050.webp",
+      "readingSha256": "99e030cfe25003c79410346a30e2549ee85d6e22225c2d1f69e402ab913b052a"
+    },
+    {
+      "page": "051",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 023, carryover: both reviewers passed)",
+      "master": "masters/scene-051.png",
+      "masterSha256": "93439583f17b5aea2f8c10402ff6469c03ff54f1f13ded51f5e7fa7c9626ed3d",
+      "readingImage": "images/published/bark-boat/r1/scene-051.webp",
+      "readingSha256": "fc5ab656d212d81af8e403f37f372ea7d964bfabc2da67905b0fd1f7ae24171d"
+    },
+    {
+      "page": "052",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 024, carryover: both reviewers passed)",
+      "master": "masters/scene-052.png",
+      "masterSha256": "38792fe0ed19e901b9f4d7944da925615e8b3a8763e94c6086c41617afaa7922",
+      "readingImage": "images/published/bark-boat/r1/scene-052.webp",
+      "readingSha256": "d8a781b949afd2810a401f55d085ad9bb697cb1432407e34d8944568bea4bdd6"
+    },
+    {
+      "page": "053",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 025, carryover: both reviewers passed)",
+      "master": "masters/scene-053.png",
+      "masterSha256": "286be67b213165f8a02cbb5396806dc59fbc216979fed128f058a530aefa7ecc",
+      "readingImage": "images/published/bark-boat/r1/scene-053.webp",
+      "readingSha256": "c9e33e695d6631569b8e51113a98c34abdeaecb40246ac61e955135b37a6b9f7"
+    },
+    {
+      "page": "054",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 026, carryover: both reviewers passed)",
+      "master": "masters/scene-054.png",
+      "masterSha256": "f161aab06e71b54b094ecfc8da3eb6408104f8207138cc9b2ca2526fd594a004",
+      "readingImage": "images/published/bark-boat/r1/scene-054.webp",
+      "readingSha256": "88995f93fd768cb8a7df89e76fdf6ad7725d5339e469dbcd7d91b6365020d8ae"
+    },
+    {
+      "page": "055",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 027, carryover: both reviewers passed)",
+      "master": "masters/scene-055.png",
+      "masterSha256": "639e65ed6daf3655a5311ef24ccc8b59a80f5b65385388a854d2fffe135d4ca1",
+      "readingImage": "images/published/bark-boat/r1/scene-055.webp",
+      "readingSha256": "6443c184ed77ea2594e7ab597deac41a60189dcee0896ea95ce5cf09f47ed324"
+    },
+    {
+      "page": "056",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 028, carryover: both reviewers passed)",
+      "master": "masters/scene-056.png",
+      "masterSha256": "8361ae528e41e04ffba66bab82222e922da543223b558d17a861e00c68cb2505",
+      "readingImage": "images/published/bark-boat/r1/scene-056.webp",
+      "readingSha256": "9438f172c72f493ce5336aa15ca961a7fe7e8916d02bfc5f4f273c2e315f1a28"
+    },
+    {
+      "page": "057",
+      "kind": "new",
+      "admittedBy": "bark-review 6e29c3f + neon 6a513d3",
+      "master": "masters/scene-057.png",
+      "masterSha256": "bcd63ed8078b2245f05c68d4c4afb2fc58342a3365b6d852a603be2677d218ac",
+      "readingImage": "images/published/bark-boat/r1/scene-057.webp",
+      "readingSha256": "2d4de46305b07d9ce4c1124b19e8eba8197e8157f5361cb7c523186e5d49c512"
+    },
+    {
+      "page": "058",
+      "kind": "new",
+      "admittedBy": "bark-review 6e29c3f + neon 6a513d3",
+      "master": "masters/scene-058.png",
+      "masterSha256": "ed3a77695d8fd00d4930fff9a3ccb56125590cc5126179772e9a5cd3953d8f48",
+      "readingImage": "images/published/bark-boat/r1/scene-058.webp",
+      "readingSha256": "03991f4d081551446c6b33fd2fd6bd28c4127d23462049c1af874f1192be5fe5"
+    },
+    {
+      "page": "059",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 031, carryover: both reviewers passed)",
+      "master": "masters/scene-059.png",
+      "masterSha256": "85eb271869d2dd175de327848ba42d5786adedc32af2ac0a70b5b1adfe0b18a1",
+      "readingImage": "images/published/bark-boat/r1/scene-059.webp",
+      "readingSha256": "a8a2ce13f91c58e033fdbb29ae2105618b3074bec6190fd7e396482bdc0eac7d"
+    },
+    {
+      "page": "060",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 032, carryover: both reviewers passed)",
+      "master": "masters/scene-060.png",
+      "masterSha256": "ba126d146b5592cbe07d54f9136483d6a6820dde917d1f6d64e4fee3b9b0c227",
+      "readingImage": "images/published/bark-boat/r1/scene-060.webp",
+      "readingSha256": "87db29b779450fcdac84729ddff89f4c7f6248106ba8f226ad36b4389d1a29a6"
+    },
+    {
+      "page": "061",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 033, carryover: both reviewers passed)",
+      "master": "masters/scene-061.png",
+      "masterSha256": "1d77579ba46b15320229ac94bcef1a672ac18b417bc2bdaf311922cf2c8aa436",
+      "readingImage": "images/published/bark-boat/r1/scene-061.webp",
+      "readingSha256": "cf9c032453ecee118d535e0de29af788855cbd9f05ac5e29f28ac3b17a0fad60"
+    },
+    {
+      "page": "062",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 034, carryover: both reviewers passed)",
+      "master": "masters/scene-062.png",
+      "masterSha256": "aa747e9d5ec98b6609251a61ddb10bb67739f0b8b15bf79af9c3903c3d9bb63c",
+      "readingImage": "images/published/bark-boat/r1/scene-062.webp",
+      "readingSha256": "fe03549ac16c3d6b6a788c8dcbdf6baf320b38a4d275d9012e96808002d51a49"
+    },
+    {
+      "page": "063",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 035, carryover: both reviewers passed)",
+      "master": "masters/scene-063.png",
+      "masterSha256": "56d574a17379708a2c650581ce57e0eab0bd5a2f29aab3b93d493e6c4991c812",
+      "readingImage": "images/published/bark-boat/r1/scene-063.webp",
+      "readingSha256": "96942ccf9b25cf47700dec0f6547332181033efed4c5eda4f9b5a184b374321b"
+    },
+    {
+      "page": "064",
+      "kind": "new",
+      "admittedBy": "bark-review c31a326 + neon 13a9214",
+      "master": "masters/scene-064.png",
+      "masterSha256": "142e316c19662f06233af42f00426ccbab55c60c03bb9d40fe2cfd96003ef065",
+      "readingImage": "images/published/bark-boat/r1/scene-064.webp",
+      "readingSha256": "939703678b14e0fc5bef6aeaafb6bddcc520e12c6d535a328f71d9e8da20b423"
+    },
+    {
+      "page": "065",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 037, carryover: both reviewers passed)",
+      "master": "masters/scene-065.png",
+      "masterSha256": "e521c558330c886c8c8610ac84f612de3f84a64219790376e9e3b12a26f08b04",
+      "readingImage": "images/published/bark-boat/r1/scene-065.webp",
+      "readingSha256": "bd41b4be690a675fdfba02e19e4fb2035be63c8c2e2afad02273a9509d082880"
+    },
+    {
+      "page": "066",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 038, carryover: both reviewers passed)",
+      "master": "masters/scene-066.png",
+      "masterSha256": "8148bda285e86bffb7adce313ae2c3bc9247b3d715c9a71016b9fee46750350a",
+      "readingImage": "images/published/bark-boat/r1/scene-066.webp",
+      "readingSha256": "038feda63818075b5cc0138d6a86bad35ca3e216cd7de03ad267e4d0c4ff04bc"
+    },
+    {
+      "page": "067",
+      "kind": "new",
+      "admittedBy": "bark-review c31a326 + neon 13a9214",
+      "master": "masters/scene-067.png",
+      "masterSha256": "ebb60f377e94d9fc3fd4dc445190bc7e1bfb9adad403d76a611bdfc2ee78e580",
+      "readingImage": "images/published/bark-boat/r1/scene-067.webp",
+      "readingSha256": "48a04281f2c051d2efdcbfa529ce983f48e93442b1f2357e352b013bd538e0a8"
+    },
+    {
+      "page": "068",
+      "kind": "new",
+      "admittedBy": "bark-review 86afa9f + neon f476d80",
+      "master": "masters/scene-068.png",
+      "masterSha256": "289a4e859febae0342a9f997b80a474f9a9197b0e46c54bce88cfa6091e01887",
+      "readingImage": "images/published/bark-boat/r1/scene-068.webp",
+      "readingSha256": "24d5372c92a8a09f4e0045fb1bc7f898a77374bee029cce92786a67756bca9e4"
+    },
+    {
+      "page": "069",
+      "kind": "new",
+      "admittedBy": "bark-review 86afa9f + neon f476d80",
+      "master": "masters/scene-069.png",
+      "masterSha256": "ddfe45e36c2f7649fb94fccdb054304a7316cb11622b5a5662ea1bc03a0c1db8",
+      "readingImage": "images/published/bark-boat/r1/scene-069.webp",
+      "readingSha256": "a00018db7f1ed48a4b4698f0be9cde1fa167a4f8c0fa17f27c051862f63d95e6"
+    },
+    {
+      "page": "070",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 041, carryover: both reviewers passed)",
+      "master": "masters/scene-070.png",
+      "masterSha256": "fbf33c11f5661fe8e7cc39adb211392c4b4546a516998785aed67241babe5a80",
+      "readingImage": "images/published/bark-boat/r1/scene-070.webp",
+      "readingSha256": "376729276e7bd804ec8750b44711c63076cbec99f0d60ae9856c4f86f24e330b"
+    },
+    {
+      "page": "071",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 042, carryover: both reviewers passed)",
+      "master": "masters/scene-071.png",
+      "masterSha256": "c97921ff4f6e6d6705c3ae17b2ce4023fdcbf840ed934ec32d82277d03fcf339",
+      "readingImage": "images/published/bark-boat/r1/scene-071.webp",
+      "readingSha256": "0e972778b000773e2b4d61fc8a1762465892467fb18126a4cad7752de9758f15"
+    },
+    {
+      "page": "072",
+      "kind": "new",
+      "admittedBy": "bark-review 634a958 + neon fa18598",
+      "master": "masters/scene-072.png",
+      "masterSha256": "c5835256f11ab3c102c53b2b756c22e8d43ab219ef8bdc7352c0fbd5aa6cb503",
+      "readingImage": "images/published/bark-boat/r1/scene-072.webp",
+      "readingSha256": "4783d1f1c6e2cf7ec4d989b96a3844d353e29ac565278ee9854b0fe0c2782117"
+    },
+    {
+      "page": "073",
+      "kind": "new",
+      "admittedBy": "bark-review 4dbb0f6 + neon 13a9214",
+      "master": "masters/scene-073.png",
+      "masterSha256": "b169918ff568edf0ff8ac963735b6b51e5a77ab2f0984ac87b4a156ea8d54994",
+      "readingImage": "images/published/bark-boat/r1/scene-073.webp",
+      "readingSha256": "941a2305b5d31378ec1d7fc2cdf573f17c3e4be75d21f9553450124da56b7a6a"
+    },
+    {
+      "page": "074",
+      "kind": "new",
+      "admittedBy": "bark-review 44c3b60 + neon 13a3df0",
+      "master": "masters/scene-074.png",
+      "masterSha256": "40c964e4d941d3b2b6db13cdebb1feca4cae76d567b69b7825021773e711fcba",
+      "readingImage": "images/published/bark-boat/r1/scene-074.webp",
+      "readingSha256": "a0364e932d08b6aafdd3345180f4d906cb7ec7e30bf5383c8ce84e380c6a9e96"
+    },
+    {
+      "page": "075",
+      "kind": "new",
+      "admittedBy": "bark-review 634a958 + neon fa18598",
+      "master": "masters/scene-075.png",
+      "masterSha256": "fa909c29db6f9bfd12125ce2ad31b6d0956b896485578ccd67d7517cdddfef7e",
+      "readingImage": "images/published/bark-boat/r1/scene-075.webp",
+      "readingSha256": "001b26dc591b074c897bebdf3050dc237e6e0b1a50b2b0094ed17c1cdb5435da"
+    },
+    {
+      "page": "076",
+      "kind": "new",
+      "admittedBy": "bark-review e4fdc33 + neon 46ac119",
+      "master": "masters/scene-076.png",
+      "masterSha256": "3f39e8871efb8e3ca1b5baac04d8e6342e6e0ae96ab5155d7442ea4e9eaf7a22",
+      "readingImage": "images/published/bark-boat/r1/scene-076.webp",
+      "readingSha256": "44cbc7c23284f975e9833f80295ed95edc1bc76ef3d7a340661d068484cd270b"
+    },
+    {
+      "page": "077",
+      "kind": "new",
+      "admittedBy": "bark-review 673c911 + neon cee8e90",
+      "master": "masters/scene-077.png",
+      "masterSha256": "fd8f9030316475d4092dc93ee7d9c38d4b314146e69970ef7184fbda16f55d98",
+      "readingImage": "images/published/bark-boat/r1/scene-077.webp",
+      "readingSha256": "69cd949584b67debeed96f5942e1ec8309b298378562a58823f05125d0da6c8c"
+    },
+    {
+      "page": "078",
+      "kind": "new",
+      "admittedBy": "bark-review e4fdc33 + neon 46ac119",
+      "master": "masters/scene-078.png",
+      "masterSha256": "f07b55e2b7fbd4b2f87e88f1ae5c7eeb8b09442de86a7e22990923a128a3c674",
+      "readingImage": "images/published/bark-boat/r1/scene-078.webp",
+      "readingSha256": "b290d5107b93850e97d93b36e7140393a9149432871c0c384c78bcaff270a197"
+    },
+    {
+      "page": "079",
+      "kind": "new",
+      "admittedBy": "bark-review e112d77 + neon bca55af",
+      "master": "masters/scene-079.png",
+      "masterSha256": "bd27e2ff24e934cdc2eedf0ebda7ad316111584c27f74097114afe00744018f4",
+      "readingImage": "images/published/bark-boat/r1/scene-079.webp",
+      "readingSha256": "d8259716e31df6c87916fdebc0362a8db7e9da7cdca857158f73f7f965511ae4"
+    },
+    {
+      "page": "080",
+      "kind": "new",
+      "admittedBy": "bark-review e112d77 + neon bca55af",
+      "master": "masters/scene-080.png",
+      "masterSha256": "2f27113b9ecb5a38ea03686d504ba55d2b1b122ab12cd52d3d3b1cfc5273f191",
+      "readingImage": "images/published/bark-boat/r1/scene-080.webp",
+      "readingSha256": "e5919b8e90ed782655edd92c2f4f0092b096e513ec49da063eef5761b7e44b58"
+    },
+    {
+      "page": "081",
+      "kind": "new",
+      "admittedBy": "bark-review e112d77 + neon bca55af",
+      "master": "masters/scene-081.png",
+      "masterSha256": "16a675bfb1a2bc47cc17205718e6a72a2596ae0928804de9915a55e0b26e3e2b",
+      "readingImage": "images/published/bark-boat/r1/scene-081.webp",
+      "readingSha256": "beda03c90ba2e79012e2615c03eefc89fb3f2bfc0ef0382f0677094f998da549"
+    },
+    {
+      "page": "082",
+      "kind": "new",
+      "admittedBy": "bark-review c6095b3 + neon f4f28b8",
+      "master": "masters/scene-082.png",
+      "masterSha256": "326ce5848601e756b010d406a4171a199d3a6d0773a0225cc3b9afb7226cb0a4",
+      "readingImage": "images/published/bark-boat/r1/scene-082.webp",
+      "readingSha256": "28514900fb8fe0746b3a1f75981eb320ec0931eb5eb375a70acbc5afb9b521f1"
+    },
+    {
+      "page": "083",
+      "kind": "new",
+      "admittedBy": "bark-review d64bb0e + neon 7fbb256",
+      "master": "masters/scene-083.png",
+      "masterSha256": "a9276b90be377f346aee03ffcadf76f048c54f21528d26c02e5b5e1bc2d65a51",
+      "readingImage": "images/published/bark-boat/r1/scene-083.webp",
+      "readingSha256": "d2188bc6a354c7f737278e070f73dc0485b1d7ec392d78383fd3400611725a49"
+    },
+    {
+      "page": "084",
+      "kind": "new",
+      "admittedBy": "bark-review 6665e47 + neon 92c231b",
+      "master": "masters/scene-084.png",
+      "masterSha256": "b77c6bf6d19b288322706d9b4c94bbca71fa3c72dd99764968c10033d43cee3d",
+      "readingImage": "images/published/bark-boat/r1/scene-084.webp",
+      "readingSha256": "6810f055d3d20c42f682b6d43e91c2b32fc30403c7f99b79cf627da8a4031ec5"
+    },
+    {
+      "page": "085",
+      "kind": "new",
+      "admittedBy": "bark-review 2a4c398 + neon cd3d416",
+      "master": "masters/scene-085.png",
+      "masterSha256": "b3ded1e4871967e9163cc4cea470e29b8915ada188c37089500b735aff139e91",
+      "readingImage": "images/published/bark-boat/r1/scene-085.webp",
+      "readingSha256": "ba1c83724df1011b0f1719d883ca799fe0e3b4acb2bfa461d7c4215a838507eb"
+    },
+    {
+      "page": "086",
+      "kind": "new",
+      "admittedBy": "bark-review 80831ea + neon cd3d416",
+      "master": "masters/scene-086.png",
+      "masterSha256": "45552f58010026c85aaf6b32b7e9b82a4f3ccf52335821bd85eeae0eadd29f5c",
+      "readingImage": "images/published/bark-boat/r1/scene-086.webp",
+      "readingSha256": "e9face53e339229ecd256665b4879e616cfef0110bb67e4afc6aafa098747cfe"
+    },
+    {
+      "page": "087",
+      "kind": "new",
+      "admittedBy": "bark-review 80831ea + neon cd3d416",
+      "master": "masters/scene-087.png",
+      "masterSha256": "1c6b178bd77bd03837bc24108daa888e82b4fa2be3c5cb85ebfeb695c0e7176e",
+      "readingImage": "images/published/bark-boat/r1/scene-087.webp",
+      "readingSha256": "9cee89050cc84fac09cad1880b1afb7261bcdb23468db0ce710b3f351ad1263d"
+    },
+    {
+      "page": "088",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon b1809d7",
+      "master": "masters/scene-088.png",
+      "masterSha256": "e980179303062bb31e30cd4fbaa9aae6ba35e6b16cca94ba2beda045372bd1ad",
+      "readingImage": "images/published/bark-boat/r1/scene-088.webp",
+      "readingSha256": "95c1bc184db6f8c7a6ce4c7faf8b9b3127d6184f7612c87d7882033ce5c57b1f"
+    },
+    {
+      "page": "089",
+      "kind": "new",
+      "admittedBy": "bark-review 2a4c398 + neon 1948c25",
+      "master": "masters/scene-089.png",
+      "masterSha256": "9ea890d42d194f23cc1d4b2356a4bf2a050a0476818a4885e9b03e37ee6eff02",
+      "readingImage": "images/published/bark-boat/r1/scene-089.webp",
+      "readingSha256": "0e0ba08af7c9808d75658ea3355fa0a50b7ecd46530889471781e560a22d04ec"
+    },
+    {
+      "page": "090",
+      "kind": "new",
+      "admittedBy": "bark-review 6665e47 + neon 92c231b",
+      "master": "masters/scene-090.png",
+      "masterSha256": "c1f27591330d241ccbf872d7001979a304af057e44c503e5c1add9ea801d43ae",
+      "readingImage": "images/published/bark-boat/r1/scene-090.webp",
+      "readingSha256": "34ced6b19f6602442477422593e8a13876b14c833dd033325a4d46d5d0066872"
+    },
+    {
+      "page": "091",
+      "kind": "new",
+      "admittedBy": "bark-review f416e70 + neon d6b1f8d",
+      "master": "masters/scene-091.png",
+      "masterSha256": "11352491e0e8462c1fe982b689c1c5090d2cd861b05d8aba3e58b7fdbc0a9b02",
+      "readingImage": "images/published/bark-boat/r1/scene-091.webp",
+      "readingSha256": "6940d7bce9a14a0516ef4deab3720b58a1c15be8a060109f8d7625cd6389f6d7"
+    },
+    {
+      "page": "092",
+      "kind": "new",
+      "admittedBy": "bark-review a41213e + neon f193a6c",
+      "master": "masters/scene-092.png",
+      "masterSha256": "37ca101ea4d708218af29033becea2eff7c4b15d97ce644832628e9d9e7b6e79",
+      "readingImage": "images/published/bark-boat/r1/scene-092.webp",
+      "readingSha256": "c8f673d5b4102424e10499d5c39cd425d9517663e1b5018deee4baf3d16a5e89"
+    },
+    {
+      "page": "093",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon b1809d7",
+      "master": "masters/scene-093.png",
+      "masterSha256": "9a3555d2d495292807873fa81d4fbabd7c1936f29487a648a779aa6f4d475e0c",
+      "readingImage": "images/published/bark-boat/r1/scene-093.webp",
+      "readingSha256": "23454581f604f72db7620a6c7081491e2626bf611fab9edbc08c3c9ca2dae608"
+    },
+    {
+      "page": "094",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon b1809d7",
+      "master": "masters/scene-094.png",
+      "masterSha256": "6e3e9d4f0331ab77e34fd72ef0dff210ad575f073f843f126f4cb5a07511d5fd",
+      "readingImage": "images/published/bark-boat/r1/scene-094.webp",
+      "readingSha256": "4edb34c9ebcdb2a8abb79fd57fee05d3648ed89079375733c1cd3e8f350bcae7"
+    },
+    {
+      "page": "095",
+      "kind": "new",
+      "admittedBy": "bark-review a000686 + neon 2bf89d2",
+      "master": "masters/scene-095.png",
+      "masterSha256": "571d76e9e4af03069329de2096c3d3ba23706c817ce7e627a543e25b51adb8e2",
+      "readingImage": "images/published/bark-boat/r1/scene-095.webp",
+      "readingSha256": "9a791bfd0fb676af1740939916e5ff52b4696ae56ba81dd2240958a25dc439c5"
+    },
+    {
+      "page": "096",
+      "kind": "new",
+      "admittedBy": "bark-review 5dea02d + neon d5a44ec",
+      "master": "masters/scene-096.png",
+      "masterSha256": "727b448ac50077cc57637f9f4084ed788508c073282c31c2dfa2ae7af6cdd1c0",
+      "readingImage": "images/published/bark-boat/r1/scene-096.webp",
+      "readingSha256": "e3fdcd5dc13fcad87e79a1f36bee96ca1dbf9b37fd7b5a29bb750134ca7cec4c"
+    },
+    {
+      "page": "097",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon b1809d7",
+      "master": "masters/scene-097.png",
+      "masterSha256": "05a555c609ed41b50bd034915e987dbbe5658e209399fe0d03d5eb2a8e741b47",
+      "readingImage": "images/published/bark-boat/r1/scene-097.webp",
+      "readingSha256": "3df04ad3409ab5189c4883af5f5fa6e92bbbde6b7349965d02b030cca0ebbcb0"
+    },
+    {
+      "page": "098",
+      "kind": "new",
+      "admittedBy": "bark-review 61d7286 + neon 80e0330",
+      "master": "masters/scene-098.png",
+      "masterSha256": "de1ec2c4300171c3a122a52f42cdcabc2905c1cb503e9ed38d07c167dbb788ae",
+      "readingImage": "images/published/bark-boat/r1/scene-098.webp",
+      "readingSha256": "574c3d7141b3b886ea7adec5163ab4f2669a58dbf9d060915a266f7bd450d15e"
+    },
+    {
+      "page": "099",
+      "kind": "new",
+      "admittedBy": "bark-review 61d7286 + neon 80e0330",
+      "master": "masters/scene-099.png",
+      "masterSha256": "700c33d6dbc0163c9fe6897a78cf05812516caaa164d3ec831b97b29ff374015",
+      "readingImage": "images/published/bark-boat/r1/scene-099.webp",
+      "readingSha256": "85ac38af11e365522898b7fa4db4273af0487e6a06db9e79b0479fb0d3845c91"
+    },
+    {
+      "page": "100",
+      "kind": "new",
+      "admittedBy": "bark-review 63f12ff + neon bc55f9f",
+      "master": "masters/scene-100.png",
+      "masterSha256": "34300ad6de9d4bca19fc9d5c6e5b2fb4e382043080830aa7aed9b6bb9789a7f5",
+      "readingImage": "images/published/bark-boat/r1/scene-100.webp",
+      "readingSha256": "11a6ed7dc917ba56833efe3688b08eede23de2a7e7383ffbc7d5ef02867f92bc"
+    },
+    {
+      "page": "101",
+      "kind": "new",
+      "admittedBy": "bark-review 6b97869 + neon 732d064",
+      "master": "masters/scene-101.png",
+      "masterSha256": "84427c149a33a0bd43d0095bf02a60ddc9315b7bede9e957bf5e06c66d138238",
+      "readingImage": "images/published/bark-boat/r1/scene-101.webp",
+      "readingSha256": "6f6424ab5b450c3c4fc69973929edb6a983d996f329707a512700bf99f60b5aa"
+    },
+    {
+      "page": "102",
+      "kind": "new",
+      "admittedBy": "bark-review 0931158 + neon b40f707",
+      "master": "masters/scene-102.png",
+      "masterSha256": "37278f0c45cacb8ed0077516969cc327592765f42ffc4bf721090943b85b631e",
+      "readingImage": "images/published/bark-boat/r1/scene-102.webp",
+      "readingSha256": "102b0328dc02e44c312b86b7790a8b31e5b398646ad63a4f6de39f97eb62a077"
+    },
+    {
+      "page": "103",
+      "kind": "new",
+      "admittedBy": "bark-review 0931158 + neon b40f707",
+      "master": "masters/scene-103.png",
+      "masterSha256": "dc11dd2d2ddf70ac8f524f1df520d587fc24c33b44d08d02002bd303e42b1886",
+      "readingImage": "images/published/bark-boat/r1/scene-103.webp",
+      "readingSha256": "09e480bc3c2a9381369cb1e01dfaed4c3ea15f73655f53b165b1aa2b468e0e36"
+    },
+    {
+      "page": "104",
+      "kind": "new",
+      "admittedBy": "bark-review 39a680b + neon 12ec2ba",
+      "master": "masters/scene-104.png",
+      "masterSha256": "7b4c304710eb7d71bddda038e6481c446138c89cef50385d00b68ff024854593",
+      "readingImage": "images/published/bark-boat/r1/scene-104.webp",
+      "readingSha256": "7070ab65b840b160a3a3a3dbcf78b76822f582e0407832bcf9689e46fa54ac25"
+    },
+    {
+      "page": "105",
+      "kind": "new",
+      "admittedBy": "bark-review 42dd56a + neon 2013292",
+      "master": "masters/scene-105.png",
+      "masterSha256": "c46d1ec776aa185b319ab6dde29999a1e23fbc5944b1022eb1e51aa19e017517",
+      "readingImage": "images/published/bark-boat/r1/scene-105.webp",
+      "readingSha256": "1f0c1d09e50a86e0aae48d46afd8524307839c1227be0cfc1b4a0047efaf5d6f"
+    },
+    {
+      "page": "106",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 074, carryover: both reviewers passed)",
+      "master": "masters/scene-106.png",
+      "masterSha256": "c5e3f66f8c55ad6304deda9ae16eb0ccaf28d795549ca30e868a7eb9fa44717e",
+      "readingImage": "images/published/bark-boat/r1/scene-106.webp",
+      "readingSha256": "f651af79d8308d7c8304610ce8e72822003aa7aa11b8fb2e461921bfcf5d5552"
+    },
+    {
+      "page": "107",
+      "kind": "new",
+      "admittedBy": "bark-review 42dd56a + neon dcfff60",
+      "master": "masters/scene-107.png",
+      "masterSha256": "96c1279834332762813dcf37d97db5c0f3cc076466287ccb07739a4c27edda28",
+      "readingImage": "images/published/bark-boat/r1/scene-107.webp",
+      "readingSha256": "061743421d4e8c7e66a2254ec5abb5a470e1c8d159b9cce3fa32b540cf044126"
+    },
+    {
+      "page": "108",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 077, carryover: both reviewers passed)",
+      "master": "masters/scene-108.png",
+      "masterSha256": "b5cdcdb57532a6a188bfc3d3e2acf13e16c8ace38ff78f406898a0549b5703b0",
+      "readingImage": "images/published/bark-boat/r1/scene-108.webp",
+      "readingSha256": "ff4b8c292c8200229e21fe98df9635a61fd43a632cae01749f8142da948569b5"
+    },
+    {
+      "page": "109",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 078, carryover: both reviewers passed)",
+      "master": "masters/scene-109.png",
+      "masterSha256": "251d50b870eb575b080ec7bab44e43210a16e7807c563af3f194f1b1b0ef1e64",
+      "readingImage": "images/published/bark-boat/r1/scene-109.webp",
+      "readingSha256": "49d6cbecc6b49e1c68e611451cbaa4bbeb9bede58fb0f9e89fec4ad47acfff58"
+    },
+    {
+      "page": "110",
+      "kind": "new",
+      "admittedBy": "bark-review 2cb7bd0 + neon bed494f",
+      "master": "masters/scene-110.png",
+      "masterSha256": "71a07533c4482981ef143debd6626563222ba141d706edcc8fb9e0cc40f93184",
+      "readingImage": "images/published/bark-boat/r1/scene-110.webp",
+      "readingSha256": "3d42dfd22022c273386022b612103b2f48f0f16a608d8c50470393bb3e72d3e6"
+    },
+    {
+      "page": "111",
+      "kind": "new",
+      "admittedBy": "bark-review 296b12b + neon 46ac119",
+      "master": "masters/scene-111.png",
+      "masterSha256": "16646f28a293a960f0f14e8c52362a6d364a833a435b7e54aef81e4eab0a19c0",
+      "readingImage": "images/published/bark-boat/r1/scene-111.webp",
+      "readingSha256": "b90066183ac8c69818c6c7e8348187be3b3a763feaa184a65816225050b0ee30"
+    },
+    {
+      "page": "112",
+      "kind": "new",
+      "admittedBy": "bark-review 6a9abfb + neon 13a3df0",
+      "master": "masters/scene-112.png",
+      "masterSha256": "bb48857fe7a388228ec7121468db8a08ff05ce7ea7ba3e05d3a858f6e22a9c1a",
+      "readingImage": "images/published/bark-boat/r1/scene-112.webp",
+      "readingSha256": "8808e95338c345bdf076eb9394d9a64d291a3fc82ebac65e94d75b1ca90e7e46"
+    },
+    {
+      "page": "113",
+      "kind": "new",
+      "admittedBy": "bark-review 9f23939 + neon cee8e90",
+      "master": "masters/scene-113.png",
+      "masterSha256": "4e939306a7a5a2c261881d11805297e51834bc9dcf58962f6edb633e1f85f992",
+      "readingImage": "images/published/bark-boat/r1/scene-113.webp",
+      "readingSha256": "2148edbb96b6576c0c55f8894676bce0d5f27f58b95da871034f7efa201cb56f"
+    },
+    {
+      "page": "114",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 087, carryover: both reviewers passed)",
+      "master": "masters/scene-114.png",
+      "masterSha256": "665846e5a7a62f509640dd47686509eca18f5646c3c3e88e4183d67f94e07d1c",
+      "readingImage": "images/published/bark-boat/r1/scene-114.webp",
+      "readingSha256": "fd2d0ab47e7d77d50911cf1ef422940abb76f46fbf3c8c535654a2cdbb883398"
+    },
+    {
+      "page": "115",
+      "kind": "new",
+      "admittedBy": "bark-review 2cb7bd0 + neon bed494f",
+      "master": "masters/scene-115.png",
+      "masterSha256": "2245e9533c6c22986f73a272ca041d7715ffbbc212f5226c86f330baaa45ee2c",
+      "readingImage": "images/published/bark-boat/r1/scene-115.webp",
+      "readingSha256": "52510c2c9ee80709206e3d9c25ff099eb69dbc6fd40b3b2177bf708717f0095d"
+    },
+    {
+      "page": "116",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 089, carryover: both reviewers passed)",
+      "master": "masters/scene-116.png",
+      "masterSha256": "133efc5bf0e7d20535ddefcd470e73cd5558d8f4c124b10467098c597baf3be1",
+      "readingImage": "images/published/bark-boat/r1/scene-116.webp",
+      "readingSha256": "c456fca57bf2077826ae25ad0d3b0be97535d5468ff59fdc6890be2a043b8087"
+    },
+    {
+      "page": "117",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 091, carryover: both reviewers passed)",
+      "master": "masters/scene-117.png",
+      "masterSha256": "14173f552a18ea7f81f655600af612c561d26cf9e3368d8f61dbafdde05ffe89",
+      "readingImage": "images/published/bark-boat/r1/scene-117.webp",
+      "readingSha256": "d6acdf4a89fa214be65ccecc5dca9f0009938503f5593002fff5cf8da6328fcb"
+    },
+    {
+      "page": "118",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 092, carryover: both reviewers passed)",
+      "master": "masters/scene-118.png",
+      "masterSha256": "1167cc228268836988e9c4734dd58f97c3963744e44e6e8afc23cf86e3dafa46",
+      "readingImage": "images/published/bark-boat/r1/scene-118.webp",
+      "readingSha256": "700203badc5753ee9f32e5142ba80e3abdd015b230db650d30b0f542295fd449"
+    },
+    {
+      "page": "119",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 094, carryover: both reviewers passed)",
+      "master": "masters/scene-119.png",
+      "masterSha256": "239cb641a7b6f3b5fce757b60fdb835f14b281ec08524f8472dbec0414deec29",
+      "readingImage": "images/published/bark-boat/r1/scene-119.webp",
+      "readingSha256": "168f88db17928a2db1f82f8bd5133d4697a0fd7d518f212a66dc860a17ae20be"
+    },
+    {
+      "page": "120",
+      "kind": "new",
+      "admittedBy": "bark-review d64bb0e + neon 7fbb256",
+      "master": "masters/scene-120.png",
+      "masterSha256": "47b5b41f560602cae93c67f12a6f9ef22d677c317c17c5fb08cfc88062930d44",
+      "readingImage": "images/published/bark-boat/r1/scene-120.webp",
+      "readingSha256": "7d9165f73f5a3453f618babd5bd9f21cb22ac3b0e53fcd09c202344099f3e50b"
+    },
+    {
+      "page": "121",
+      "kind": "new",
+      "admittedBy": "bark-review d64bb0e + neon 7fbb256",
+      "master": "masters/scene-121.png",
+      "masterSha256": "703bc44c6782ae1664f02304175e81b776c975f8e8cd8b6b719f1b5b88b57709",
+      "readingImage": "images/published/bark-boat/r1/scene-121.webp",
+      "readingSha256": "0de4c0707781f2f4f4b93727ee8aecd6daafea850508e419ebba441ef972888c"
+    },
+    {
+      "page": "122",
+      "kind": "new",
+      "admittedBy": "bark-review f45fb42 + neon 08c3977",
+      "master": "masters/scene-122.png",
+      "masterSha256": "37e6c2ba7e269ffc5af9f5f3e1bcfda051fcfb5c3a1dc3b22e72302a44e1b6ae",
+      "readingImage": "images/published/bark-boat/r1/scene-122.webp",
+      "readingSha256": "5511ae1d21e28faed77c0a964dfee4505b9e0c4dde2ce5caf15b34b8b12ac6e4"
+    },
+    {
+      "page": "123",
+      "kind": "new",
+      "admittedBy": "bark-review 4a6a122 + neon 7fbb256",
+      "master": "masters/scene-123.png",
+      "masterSha256": "f5adfcedb1a87fd9754986e2b039d8a463d06b445ef300e130cdb382a0906395",
+      "readingImage": "images/published/bark-boat/r1/scene-123.webp",
+      "readingSha256": "3f14962d6c46b5cbeff10999a0969e16bbbe03d0145d2dc4e50a08d8f6614fd8"
+    },
+    {
+      "page": "124",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 101, carryover: both reviewers passed)",
+      "master": "masters/scene-124.png",
+      "masterSha256": "58b29a1c2339556e3e0fd7ca96f4aa6ebf61b453de296ae8b0a656b9afb5bcf8",
+      "readingImage": "images/published/bark-boat/r1/scene-124.webp",
+      "readingSha256": "50c6d1dec4cd72c0f08716e7b8f7a86397b7418599135533b020049e4fdc6578"
+    },
+    {
+      "page": "125",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 103, carryover: both reviewers passed)",
+      "master": "masters/scene-125.png",
+      "masterSha256": "371fdbeae1b9eac45e68853ca134a555fb66f35e730c460fa4ade83c0bd4d20a",
+      "readingImage": "images/published/bark-boat/r1/scene-125.webp",
+      "readingSha256": "62bb3a3dca52d5b90b82ce4d2bd9d81801a7e759374c9c932cf30744fc6f042f"
+    },
+    {
+      "page": "126",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 104, carryover: both reviewers passed)",
+      "master": "masters/scene-126.png",
+      "masterSha256": "84305d8d5d6bad505d8fa9f2ef113fdcd4f8d9ab20173cfe7b5139abd87f9fc7",
+      "readingImage": "images/published/bark-boat/r1/scene-126.webp",
+      "readingSha256": "2e2f5df67201b9311871c6dba0ab46d2abe0abe818da32a43200f583f8d4eb4f"
+    },
+    {
+      "page": "127",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 105, carryover: both reviewers passed)",
+      "master": "masters/scene-127.png",
+      "masterSha256": "bfb6bc2e5398f261c08367931629666c12229a977b738f562c319af2b2f5451e",
+      "readingImage": "images/published/bark-boat/r1/scene-127.webp",
+      "readingSha256": "e6a42bc4054f95cf023dd0283e3f4d81ac55757108a81947e7df71a1e2fe6c76"
+    },
+    {
+      "page": "128",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 106, carryover: both reviewers passed)",
+      "master": "masters/scene-128.png",
+      "masterSha256": "114c9b7f8860711dd12fb3cfe8489214393d2ba523531646359fd745122a08ca",
+      "readingImage": "images/published/bark-boat/r1/scene-128.webp",
+      "readingSha256": "62f99e0a49c54b153346acb8d4921941e28d8141feb1aeddf8e2e27ae0c9b4d9"
+    },
+    {
+      "page": "129",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 108, carryover: both reviewers passed)",
+      "master": "masters/scene-129.png",
+      "masterSha256": "bff48cc9d4019bd496a7716e9303771454c66dcb076934548edea4dbf887931c",
+      "readingImage": "images/published/bark-boat/r1/scene-129.webp",
+      "readingSha256": "fa97a8e30a39ea32170b72af235687a80940359230f80bb20e55638c86803b34"
+    },
+    {
+      "page": "130",
+      "kind": "new",
+      "admittedBy": "bark-review f45fb42 + neon 08c3977",
+      "master": "masters/scene-130.png",
+      "masterSha256": "c6cf2521ec3107b00892616e6c05bafdda5c25e4f4ced9c0c6d62e5aac89b190",
+      "readingImage": "images/published/bark-boat/r1/scene-130.webp",
+      "readingSha256": "b495ade06eaf405cc94232af7e0fbca0e1cf2c66ae2cffb36de99e4c4393eb8f"
+    },
+    {
+      "page": "131",
+      "kind": "new",
+      "admittedBy": "bark-review c0ca1b0 + neon ad0f6d1",
+      "master": "masters/scene-131.png",
+      "masterSha256": "5f8e439e57253709499c96597d063c644e3f94586dcc296f55b44a0a4522a3b9",
+      "readingImage": "images/published/bark-boat/r1/scene-131.webp",
+      "readingSha256": "feca7fdfd10cf4d2b248ffdc154361d2ee38e602c5d72561d0759245baaac799"
+    },
+    {
+      "page": "132",
+      "kind": "new",
+      "admittedBy": "bark-review 7011326 + neon 47dab9e",
+      "master": "masters/scene-132.png",
+      "masterSha256": "6aa5255d020058487f7157dd22034fe0d764a6d8fee6cd7b8a18020112a7523d",
+      "readingImage": "images/published/bark-boat/r1/scene-132.webp",
+      "readingSha256": "d031f4f4b625fa0ac6063f0ad228f4ad8aac0677f3ec6f386385fad6fd40590f"
+    },
+    {
+      "page": "133",
+      "kind": "new",
+      "admittedBy": "bark-review d250f48 + neon 47dab9e",
+      "master": "masters/scene-133.png",
+      "masterSha256": "dcdbb5016d5f0d2c6f4ad004d7a125c6d5c73654081d9b9b6514b65e26ded778",
+      "readingImage": "images/published/bark-boat/r1/scene-133.webp",
+      "readingSha256": "d16f31def9498f713662e6f2e017ca6197ab15f40c76f37b2195c1ef17d5a34b"
+    },
+    {
+      "page": "134",
+      "kind": "new",
+      "admittedBy": "bark-review 7f93205 + neon 732d064",
+      "master": "masters/scene-134.png",
+      "masterSha256": "5c62461ee721e5fdd9b4ac91a7feef10e36729132092223709bdcf2b461c9464",
+      "readingImage": "images/published/bark-boat/r1/scene-134.webp",
+      "readingSha256": "0dc1e9ca9075a62a6e8b364f15f51f6759d9412b7f789d26de8d01a1fbdb5057"
+    },
+    {
+      "page": "135",
+      "kind": "new",
+      "admittedBy": "bark-review 6567f31 + neon b40f707",
+      "master": "masters/scene-135.png",
+      "masterSha256": "86725aac3eb7d34c4bc916ae560fa3aefa8fa0f8e40ea2f563b9e2a7b19ddee2",
+      "readingImage": "images/published/bark-boat/r1/scene-135.webp",
+      "readingSha256": "c31f881d8aa9aebaa5ade957242623ceea21d1ab82b56ed70e5a71756e99af13"
+    },
+    {
+      "page": "136",
+      "kind": "new",
+      "admittedBy": "bark-review f45fb42 + neon 08c3977",
+      "master": "masters/scene-136.png",
+      "masterSha256": "4cb8c6da539206082fa50639d4301b10d6bb982c96ec5b3aaa206842341cdf3f",
+      "readingImage": "images/published/bark-boat/r1/scene-136.webp",
+      "readingSha256": "4177c13356437a009d226755a518d74db59feafd797fc0e5a4341e13ef496cfd"
+    },
+    {
+      "page": "137",
+      "kind": "new",
+      "admittedBy": "bark-review b627d4f + neon b40f707",
+      "master": "masters/scene-137.png",
+      "masterSha256": "d405c1441221e6b34e33127041ec0ecfe3b04e727a031ce10a576589735f9738",
+      "readingImage": "images/published/bark-boat/r1/scene-137.webp",
+      "readingSha256": "034d8fbd68b274db080e77b6b898d683003bca2fc59d140f9674b2716423289b"
+    },
+    {
+      "page": "138",
+      "kind": "new",
+      "admittedBy": "bark-review 42dd56a + neon dcfff60",
+      "master": "masters/scene-138.png",
+      "masterSha256": "0d8bc3ecffa88303ddb8f41a0f842202d4f26d3c1183dcd741e84b0ad06ba920",
+      "readingImage": "images/published/bark-boat/r1/scene-138.webp",
+      "readingSha256": "882a63976f70df5af873680e9a2d5f7674ff3f621c45d7f6ebbb4e3310088e34"
+    },
+    {
+      "page": "139",
+      "kind": "new",
+      "admittedBy": "bark-review 42dd56a + neon dcfff60",
+      "master": "masters/scene-139.png",
+      "masterSha256": "76f02820628bb2017faa5a1bf3639cdfbb81c933a750832b22462bb45c4726e1",
+      "readingImage": "images/published/bark-boat/r1/scene-139.webp",
+      "readingSha256": "9c7cf3857ad0c427ffa8824424426c0d791bdc26ec4b936d6e1a9631c07489d2"
+    },
+    {
+      "page": "140",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 124, carryover: both reviewers passed)",
+      "master": "masters/scene-140.png",
+      "masterSha256": "5e8abbeeabed4fbeb68ff2712b01874bd68d7a4897e56b3336893b0eccbd0d58",
+      "readingImage": "images/published/bark-boat/r1/scene-140.webp",
+      "readingSha256": "31de94160e9e8b0ed947082aa1d58e4fcdc37a5522ee6d1f9857abd6a11de823"
+    },
+    {
+      "page": "141",
+      "kind": "new",
+      "admittedBy": "bark-review 0fb43d8 + neon f4f28b8",
+      "master": "masters/scene-141.png",
+      "masterSha256": "588b9429bca480f72c6718e25e7c1a20f7b24b0109b002058d4f0f1a4259e778",
+      "readingImage": "images/published/bark-boat/r1/scene-141.webp",
+      "readingSha256": "d8a842db938389135602c4cd44e4bfcd698089ec7f89eb34d2cdbe25f8c4041a"
+    },
+    {
+      "page": "142",
+      "kind": "new",
+      "admittedBy": "bark-review 2af84c6 + neon ebfef01",
+      "master": "masters/scene-142.png",
+      "masterSha256": "7549855e7cadbc2507f901091ae39d4eda59cc7fd8b7e302d9c978bbd2ddcb8c",
+      "readingImage": "images/published/bark-boat/r1/scene-142.webp",
+      "readingSha256": "0a12d7ac59372f927cd3ea8ab1638b5ad07f3b0ddb21a034142da16a4b70062f"
+    },
+    {
+      "page": "143",
+      "kind": "new",
+      "admittedBy": "bark-review 2af84c6 + neon ebfef01",
+      "master": "masters/scene-143.png",
+      "masterSha256": "8cbc79669a938951b62a561ab3d1b4a0f8b98f1b0c7ab186635ad96ba09f41b7",
+      "readingImage": "images/published/bark-boat/r1/scene-143.webp",
+      "readingSha256": "4479ca12fbec0402bdacb2c1f1a064a1f8542a4dea4b4d5d2d6d7aaf107ef487"
+    },
+    {
+      "page": "144",
+      "kind": "new",
+      "admittedBy": "bark-review 3099324 + neon d6b1f8d",
+      "master": "masters/scene-144.png",
+      "masterSha256": "5418023be046ab3a0bc32e10a90851e66e3be45b4febeba2deff7aca4b4eb197",
+      "readingImage": "images/published/bark-boat/r1/scene-144.webp",
+      "readingSha256": "b052ca55f78d0f1cb261c0936421c9172520acbf38844ed1d7974a18bec59086"
+    },
+    {
+      "page": "145",
+      "kind": "new",
+      "admittedBy": "bark-review be6846c + neon 21166b5",
+      "master": "masters/scene-145.png",
+      "masterSha256": "ce44b31ca82341466931143d2e31b445f50d09e917a8fb130ecc233817dce2d5",
+      "readingImage": "images/published/bark-boat/r1/scene-145.webp",
+      "readingSha256": "18ee30f7e024b127b0e7b4babd0c76b9177523e174b057dcb29e790a026ec566"
+    },
+    {
+      "page": "146",
+      "kind": "new",
+      "admittedBy": "bark-review 3099324 + neon d6b1f8d",
+      "master": "masters/scene-146.png",
+      "masterSha256": "84d30addb530c9689c48fd530144906fa4acd0443fe9c3108c027ca0b30ea167",
+      "readingImage": "images/published/bark-boat/r1/scene-146.webp",
+      "readingSha256": "6a05d65480501def0694d2353c695a523896cbaf722605eab68bcd9752978459"
+    },
+    {
+      "page": "147",
+      "kind": "new",
+      "admittedBy": "bark-review be6846c + neon 21166b5",
+      "master": "masters/scene-147.png",
+      "masterSha256": "42c9af8938568da7c3ac6a95b813e4de60bf5735a8ad1340dc7c2f2b2237be8a",
+      "readingImage": "images/published/bark-boat/r1/scene-147.webp",
+      "readingSha256": "49dff3b87d342e77306cde844e70510a8240f2f234e2be6686a4257d5480b67f"
+    },
+    {
+      "page": "148",
+      "kind": "new",
+      "admittedBy": "bark-review 42bb5ba + neon e941ff8",
+      "master": "masters/scene-148.png",
+      "masterSha256": "56e58becebd574ef169b0f022fe5bc920fd982f0cbcd65d8222fd25b8e83c3f0",
+      "readingImage": "images/published/bark-boat/r1/scene-148.webp",
+      "readingSha256": "315922884607b0f261008665fd7dd4eb7943ff5e571202debcbfcaee6c786d4d"
+    },
+    {
+      "page": "149",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon dfc156b",
+      "master": "masters/scene-149.png",
+      "masterSha256": "d665d97a7a2005c53cff35ff7820dfc9b3b3f7923a7791719daa68772631782f",
+      "readingImage": "images/published/bark-boat/r1/scene-149.webp",
+      "readingSha256": "920e9dad6ee560fe70ec3e1185a6b5961626516eb02a6bdcbc3b57ea04cdc693"
+    },
+    {
+      "page": "150",
+      "kind": "new",
+      "admittedBy": "bark-review 298df44 + neon dcfff60",
+      "master": "masters/scene-150.png",
+      "masterSha256": "c480f3c59dde0c35cdaff47a9cccf831e0259725b373f785b97a0f4e0a41c89f",
+      "readingImage": "images/published/bark-boat/r1/scene-150.webp",
+      "readingSha256": "efb8b5000f43990bc8f68bda20403caa2e5f5cf777efe3ca3320accccc4e5ffe"
+    },
+    {
+      "page": "151",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon dfc156b",
+      "master": "masters/scene-151.png",
+      "masterSha256": "bb0c6bcf35f358711a69483cd9ec6a7fb1263f0a581d5f1db47e20aef6f9b85b",
+      "readingImage": "images/published/bark-boat/r1/scene-151.webp",
+      "readingSha256": "47003ad824a4bb3f178c47d26164cad0089745eab4901dbf01a10a2e02f385be"
+    },
+    {
+      "page": "152",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon dfc156b",
+      "master": "masters/scene-152.png",
+      "masterSha256": "b57f0c25c3d3bde5cf7481df9db3e3ec0cce77e4185e67b5b8e6865e267f7055",
+      "readingImage": "images/published/bark-boat/r1/scene-152.webp",
+      "readingSha256": "a06291e43360c259b036500f690f0dcdc0ab0ad387a00f2637d05cfa61546ed8"
+    },
+    {
+      "page": "153",
+      "kind": "new",
+      "admittedBy": "bark-review 5dea02d + neon d5a44ec",
+      "master": "masters/scene-153.png",
+      "masterSha256": "97d6341df322d5a5ddbfbbd4109aee98eeb85e0f91031ad20b6e954b65ab04d4",
+      "readingImage": "images/published/bark-boat/r1/scene-153.webp",
+      "readingSha256": "aa5e397009a6342f3efe5926f251cdee19df774c8c53ed1e66b5203972750c17"
+    },
+    {
+      "page": "154",
+      "kind": "new",
+      "admittedBy": "bark-review e872f2e + neon 08c3977",
+      "master": "masters/scene-154.png",
+      "masterSha256": "6edb3ba6d688627e4bbc3962da4504defa037258d9bc7bef928e1bd74fec8bad",
+      "readingImage": "images/published/bark-boat/r1/scene-154.webp",
+      "readingSha256": "442f860b35789c64e730907694c1e21193c15a0b62f3274f02572c9078450888"
+    },
+    {
+      "page": "155",
+      "kind": "new",
+      "admittedBy": "bark-review e2ac816 + neon ad0f6d1",
+      "master": "masters/scene-155.png",
+      "masterSha256": "256adc9c4580160ce9fa205a529f71acb47034b249559b654293ffba15e01b8b",
+      "readingImage": "images/published/bark-boat/r1/scene-155.webp",
+      "readingSha256": "8cc97cda81c09cdb93f960f62ef2c859e7223e7d06c7e7515ba4ee4facc57c38"
+    },
+    {
+      "page": "156",
+      "kind": "new",
+      "admittedBy": "bark-review 298df44 + neon dcfff60",
+      "master": "masters/scene-156.png",
+      "masterSha256": "ceb5ba2f3f19ad4da5cb362c2bc3911ce685784bf6caa15d80e635588713d440",
+      "readingImage": "images/published/bark-boat/r1/scene-156.webp",
+      "readingSha256": "c1c31d1c95536f239e9d86afaec18ecd1a534e590357c17d34fa955d56c0294c"
+    },
+    {
+      "page": "157",
+      "kind": "new",
+      "admittedBy": "bark-review 05960f8 + neon ad0f6d1",
+      "master": "masters/scene-157.png",
+      "masterSha256": "53ba352e7cc6db02e2fd4c9cd8115362433ef5a7181cea7017f91e583bc1f2a5",
+      "readingImage": "images/published/bark-boat/r1/scene-157.webp",
+      "readingSha256": "1c0ff32c12f37aa86b4cfbb90c56910ce50febc81e6fdbd51cbe15f2b67c8c29"
+    },
+    {
+      "page": "158",
+      "kind": "new",
+      "admittedBy": "bark-review c31a326 + neon 13a9214",
+      "master": "masters/scene-158.png",
+      "masterSha256": "8b5951ea9acdcb92d3d7779ea3e561923c072b2256e48dec98e1804e7f385f27",
+      "readingImage": "images/published/bark-boat/r1/scene-158.webp",
+      "readingSha256": "7592d8ec3f2f28015550d18e9f29520bacc750a5129fd755d1eb1a00ac556912"
+    },
+    {
+      "page": "159",
+      "kind": "new",
+      "admittedBy": "bark-review e4bc07d + neon e87dcab",
+      "master": "masters/scene-159.png",
+      "masterSha256": "51f7bbe731fbc3c3cfb6c683c4b3feb936b033cb07a7df9bf3fe0e1c05f7a247",
+      "readingImage": "images/published/bark-boat/r1/scene-159.webp",
+      "readingSha256": "c35e2eea3f61fe14fb218268e959608fe78bbdc1ae3107a501b528e3996e984d"
+    },
+    {
+      "page": "160",
+      "kind": "new",
+      "admittedBy": "bark-review 35eed1e + neon f476d80",
+      "master": "masters/scene-160.png",
+      "masterSha256": "4aedf770c091b51d458d523cfc1466b64d7560450a5558f9d5de7b079bb420a0",
+      "readingImage": "images/published/bark-boat/r1/scene-160.webp",
+      "readingSha256": "23fde7084c1b8617ec551594d2b7c428a33259649788f657f2b2831627f8e8ca"
+    },
+    {
+      "page": "161",
+      "kind": "new",
+      "admittedBy": "bark-review 35eed1e + neon f476d80",
+      "master": "masters/scene-161.png",
+      "masterSha256": "0a1aca5f7093ac9069e26c847eedd157c83b8d7ad848fa0e0f7b0346546c4b5b",
+      "readingImage": "images/published/bark-boat/r1/scene-161.webp",
+      "readingSha256": "23f320a055407921af88a9a817c9de9c60e8b26592d0a53d95b3975bfbae3f6e"
+    },
+    {
+      "page": "162",
+      "kind": "new",
+      "admittedBy": "bark-review 35eed1e + neon f476d80",
+      "master": "masters/scene-162.png",
+      "masterSha256": "85850fed0beda9975f25d24a03a8f56d86905b74b78cf838109e29248aa2575a",
+      "readingImage": "images/published/bark-boat/r1/scene-162.webp",
+      "readingSha256": "9f163689ecde93816760eb1efaa579d14df255a8c3875056589568fcc46bb502"
+    },
+    {
+      "page": "163",
+      "kind": "new",
+      "admittedBy": "bark-review c31a326 + neon 13a9214",
+      "master": "masters/scene-163.png",
+      "masterSha256": "db8eba64b57aaddbaf820f9cd194ac6c3697acfe140981a71155a9f5e53bcbed",
+      "readingImage": "images/published/bark-boat/r1/scene-163.webp",
+      "readingSha256": "d81c656518429176cc30bbcdfb9a7270c1344f06b1c3efb13f4d0050c8ab805a"
+    },
+    {
+      "page": "164",
+      "kind": "new",
+      "admittedBy": "bark-review 8972701 + neon fa18598",
+      "master": "masters/scene-164.png",
+      "masterSha256": "096478985bd9b21387342d2466b6852b00d89912277272c8b30a3279149cdbc9",
+      "readingImage": "images/published/bark-boat/r1/scene-164.webp",
+      "readingSha256": "92f25d7bb5e041a2da5a22c7fd848d813fe32969831260127b5f07ddf1087ac3"
+    },
+    {
+      "page": "165",
+      "kind": "new",
+      "admittedBy": "bark-review 1a793fd + neon fa18598",
+      "master": "masters/scene-165.png",
+      "masterSha256": "fdecd8b90eb1d4fa27302caa948ee3c45524a219f07234fc41e0ef89845ceb70",
+      "readingImage": "images/published/bark-boat/r1/scene-165.webp",
+      "readingSha256": "bd3adf9e9d3eb7a0ae599e0e0df03ebd8dbdc8c4f5b08442258c298317f0f4fd"
+    },
+    {
+      "page": "166",
+      "kind": "new",
+      "admittedBy": "bark-review 8972701 + neon fa18598",
+      "master": "masters/scene-166.png",
+      "masterSha256": "09212b90a4eaa343c1fd599ecc3d94c4f92282910d315bf43778951559428b1f",
+      "readingImage": "images/published/bark-boat/r1/scene-166.webp",
+      "readingSha256": "187b4fdfac3ead8895cd39816c543931cf0caff1176abbb28fba70a2919d7a8a"
+    },
+    {
+      "page": "167",
+      "kind": "new",
+      "admittedBy": "bark-review da51c03 + neon 13a3df0",
+      "master": "masters/scene-167.png",
+      "masterSha256": "392e173596f81cc34296a6a25265fe9cd46e0809f89ac7eb7879cc87b0832b41",
+      "readingImage": "images/published/bark-boat/r1/scene-167.webp",
+      "readingSha256": "52bcee5e30e5072c6c60eb303afaa18d3a1443651cbb04d675ea4d349a038c6d"
+    },
+    {
+      "page": "168",
+      "kind": "new",
+      "admittedBy": "bark-review 1444ce5 + neon cee8e90",
+      "master": "masters/scene-168.png",
+      "masterSha256": "7b6c783324902320952d8cd9d19753efe11f5ecc9bf8a3fa814dd10de006410b",
+      "readingImage": "images/published/bark-boat/r1/scene-168.webp",
+      "readingSha256": "71bfdcc00431776f49396caf9488532e37479b9d6646eb4dbe9dfea3ee184a78"
+    },
+    {
+      "page": "169",
+      "kind": "new",
+      "admittedBy": "bark-review 1444ce5 + neon cee8e90",
+      "master": "masters/scene-169.png",
+      "masterSha256": "45c9f9bdc7eccfa449b26e5df35ba1e667b94fdf607aa21b10afddb2140c4647",
+      "readingImage": "images/published/bark-boat/r1/scene-169.webp",
+      "readingSha256": "d15d8614f2087b581d910b7c2bfcae14a0885e746aaff357113c5b9d72bcf6cb"
+    },
+    {
+      "page": "170",
+      "kind": "new",
+      "admittedBy": "bark-review 34ec1fd + neon bed494f",
+      "master": "masters/scene-170.png",
+      "masterSha256": "7f0e69ebd24266ed6d446ec507db19a670967cf891279b569a92800e8c7d9360",
+      "readingImage": "images/published/bark-boat/r1/scene-170.webp",
+      "readingSha256": "85d6180810de0c33bf8073d97175a46666c07910be652192d715dffef379793e"
+    },
+    {
+      "page": "171",
+      "kind": "new",
+      "admittedBy": "bark-review 1444ce5 + neon cee8e90",
+      "master": "masters/scene-171.png",
+      "masterSha256": "b3285ec0a6a23afa61a7d17fe1ad85f6946c54f87acc3772d6de3387813b86f1",
+      "readingImage": "images/published/bark-boat/r1/scene-171.webp",
+      "readingSha256": "575f64c9d60538048b25939f3933e083bef418b31863dfd7d81f869108744217"
+    },
+    {
+      "page": "172",
+      "kind": "new",
+      "admittedBy": "bark-review 6f5fde2 + neon bed494f",
+      "master": "masters/scene-172.png",
+      "masterSha256": "0a217e3694725b58d478995229cee2c9b3fc2d35d11032c4ab4df4f5baf025a7",
+      "readingImage": "images/published/bark-boat/r1/scene-172.webp",
+      "readingSha256": "289b19e42b8f7af80be9013c946dffad9207fcff9b62860512a4c97d9c0daecc"
+    },
+    {
+      "page": "173",
+      "kind": "new",
+      "admittedBy": "bark-review 34ec1fd + neon bed494f",
+      "master": "masters/scene-173.png",
+      "masterSha256": "6a3572862aa94439748864120a91f869db73d6c59a535057a1220c9a36cca59c",
+      "readingImage": "images/published/bark-boat/r1/scene-173.webp",
+      "readingSha256": "6aa6e9d5cf4f2f0075c7443001eda426c5df7d0ed4c72d4347b970e590c78065"
+    },
+    {
+      "page": "174",
+      "kind": "new",
+      "admittedBy": "bark-review d64bb0e + neon 47dab9e",
+      "master": "masters/scene-174.png",
+      "masterSha256": "386c7d96c0d753ce9a9b2568bb3976002747eb2ed20d1c4b9f79d0957b67c106",
+      "readingImage": "images/published/bark-boat/r1/scene-174.webp",
+      "readingSha256": "8165b34e61f185b4f1c2749bdc598600465ac905dfc0d25bdf9b089a87d999ba"
+    },
+    {
+      "page": "175",
+      "kind": "new",
+      "admittedBy": "bark-review d64bb0e + neon 47dab9e",
+      "master": "masters/scene-175.png",
+      "masterSha256": "1b9fd7989ea23e77c46e251216130c3f1d030ec9ad2d6b9b96f16dafe1d975c2",
+      "readingImage": "images/published/bark-boat/r1/scene-175.webp",
+      "readingSha256": "290a7c1cd59048c9edac72c8fc1bce03cafa797b0211d8c665b6ec62de0b9c26"
+    },
+    {
+      "page": "176",
+      "kind": "new",
+      "admittedBy": "bark-review d250f48 + neon 47dab9e",
+      "master": "masters/scene-176.png",
+      "masterSha256": "2c48f7e4c92b2b0111c43829c463972605be868a8c55554d19200347b34249eb",
+      "readingImage": "images/published/bark-boat/r1/scene-176.webp",
+      "readingSha256": "7f21aa934c73d2a1c327f3f5ff385517f8d28b0e0c93a4fed6808f9a0238fe0d"
+    },
+    {
+      "page": "177",
+      "kind": "new",
+      "admittedBy": "bark-review d64bb0e + neon a6a53a3",
+      "master": "masters/scene-177.png",
+      "masterSha256": "135326525c21e9d1426fa63688e3a491c2f753fc80f29e3e1b35370dd267d55e",
+      "readingImage": "images/published/bark-boat/r1/scene-177.webp",
+      "readingSha256": "acc925025662b4c17d7f28d1c9f6086afaac47096a8f3a57939b7edffe2cf708"
+    },
+    {
+      "page": "178",
+      "kind": "new",
+      "admittedBy": "bark-review d64bb0e + neon a6a53a3",
+      "master": "masters/scene-178.png",
+      "masterSha256": "b53f61c356739ed6a6accf8430d2c7a3fc8078e6a9261c0d1ac17fe555824608",
+      "readingImage": "images/published/bark-boat/r1/scene-178.webp",
+      "readingSha256": "09f2e9627825abaa0f83facc7b8dd3d4dc2e7571a4f3193051fec79f74414010"
+    },
+    {
+      "page": "179",
+      "kind": "new",
+      "admittedBy": "bark-review 4a6a122 + neon a6a53a3",
+      "master": "masters/scene-179.png",
+      "masterSha256": "d2b6b84fda65e08408aaa4370a67177f56656510f6dbaad71121c3385fbb328d",
+      "readingImage": "images/published/bark-boat/r1/scene-179.webp",
+      "readingSha256": "29f18fe35fea2c7fa5b0b702266954c9f1e16a51eac466edd9f4c21ca8f50010"
+    },
+    {
+      "page": "180",
+      "kind": "new",
+      "admittedBy": "bark-review e576d86 + neon a6a53a3",
+      "master": "masters/scene-180.png",
+      "masterSha256": "c38cc9c7518c01bbe7c04d4ab2bc2ebcaf3209e684bda3aef165ce4be726a279",
+      "readingImage": "images/published/bark-boat/r1/scene-180.webp",
+      "readingSha256": "8870268bf25409354fcaaae5447567f4b2078800c68f5f913ce03e303946a9ac"
+    },
+    {
+      "page": "181",
+      "kind": "new",
+      "admittedBy": "bark-review d4a8e52 + neon a6a53a3",
+      "master": "masters/scene-181.png",
+      "masterSha256": "54de9194f6627a2502f0d23bf3c274b450f03184b14d2586ba11184e158d8011",
+      "readingImage": "images/published/bark-boat/r1/scene-181.webp",
+      "readingSha256": "ece2e1d296df6978354e06695ee25cb72c31a9fe457292531f25d749b752732a"
+    },
+    {
+      "page": "182",
+      "kind": "new",
+      "admittedBy": "bark-review d4a8e52 + neon a6a53a3",
+      "master": "masters/scene-182.png",
+      "masterSha256": "fa44a485321ba31c3b0a6830cdd130bb1913dea61ad240bf3ec557fb9bc5c0c0",
+      "readingImage": "images/published/bark-boat/r1/scene-182.webp",
+      "readingSha256": "9237bcb8022a51c9391e4caf28448417bf7cdd7bd9ecb6413c3513249093d96d"
+    },
+    {
+      "page": "183",
+      "kind": "new",
+      "admittedBy": "bark-review e36ff07 + neon a6a53a3",
+      "master": "masters/scene-183.png",
+      "masterSha256": "c81bc54aa0f305447e9dc4bade69dc2181a536be06c143a282c9c91d738e8fef",
+      "readingImage": "images/published/bark-boat/r1/scene-183.webp",
+      "readingSha256": "5a58bb731d8f9a908bfe0d0a5c77dbe64342937d2d4e2d5f5884f5f09c81ab0f"
+    },
+    {
+      "page": "184",
+      "kind": "new",
+      "admittedBy": "bark-review e36ff07 + neon a6a53a3",
+      "master": "masters/scene-184.png",
+      "masterSha256": "7744f948af81021d509d615022ae5055d2ef04da6907ebbdfa87e8a7477e566d",
+      "readingImage": "images/published/bark-boat/r1/scene-184.webp",
+      "readingSha256": "1ff9397976bec6f24042539ced874964da13c3b0e8e26b40d25d2397a7eb1a8c"
+    },
+    {
+      "page": "185",
+      "kind": "new",
+      "admittedBy": "bark-review 8009a8d + neon 24a4966",
+      "master": "masters/scene-185.png",
+      "masterSha256": "f0a8707facddd5d051816af8a8335a7786fc318d585025455db02be5468c5317",
+      "readingImage": "images/published/bark-boat/r1/scene-185.webp",
+      "readingSha256": "efa308cab794ed10993e9fc29807143324c845d800e6250e34247e001710f08d"
+    },
+    {
+      "page": "186",
+      "kind": "new",
+      "admittedBy": "bark-review e872f2e + neon 08c3977",
+      "master": "masters/scene-186.png",
+      "masterSha256": "7c661644b27c105b2f2904508760a742c5e6b56fe31cea6c22d91c6a26cb4ba1",
+      "readingImage": "images/published/bark-boat/r1/scene-186.webp",
+      "readingSha256": "0104804d8a13c5a8e34d08480e8ae9f8aec30472ce1926115b369530ac72e422"
+    },
+    {
+      "page": "187",
+      "kind": "new",
+      "admittedBy": "bark-review ff47e9c + neon cd3d416",
+      "master": "masters/scene-187.png",
+      "masterSha256": "5c6bf3e5ace9776f6457cb7ac75fa29cb023249fde1339d36198ace423196755",
+      "readingImage": "images/published/bark-boat/r1/scene-187.webp",
+      "readingSha256": "cf2ed623982a3a1601717a107e653b7a243ef519ef9954dcc18ad2af5301d136"
+    },
+    {
+      "page": "188",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 190, carryover: both reviewers passed)",
+      "master": "masters/scene-188.png",
+      "masterSha256": "7e4f5f43ee6f70d5009f071cf7ea99a6f0b124fd1ee5379706b2f9739eba1470",
+      "readingImage": "images/published/bark-boat/r1/scene-188.webp",
+      "readingSha256": "d86014f7d349bb9c6928c9f62c112f3f36bf8e2b7e0ae26c79324f0348b5a196"
+    },
+    {
+      "page": "189",
+      "kind": "new",
+      "admittedBy": "bark-review e36ff07 + neon cd3d416",
+      "master": "masters/scene-189.png",
+      "masterSha256": "5a9712789f38edc83ce6e763c0619eded1d0e3dcd241264b7ab2049f934af8d0",
+      "readingImage": "images/published/bark-boat/r1/scene-189.webp",
+      "readingSha256": "d60d18819737e422989ab65f780a496639f4674817571c56fca35308ad9ad99e"
+    },
+    {
+      "page": "190",
+      "kind": "new",
+      "admittedBy": "bark-review e576d86 + neon 24a4966",
+      "master": "masters/scene-190.png",
+      "masterSha256": "2028f4eee761e5bb27aa1d3c8304e3fb314b85a5ee9ec90deaed3d7a0aa39d54",
+      "readingImage": "images/published/bark-boat/r1/scene-190.webp",
+      "readingSha256": "2f1d4b3e034f5385937ec0f3c39dce97c9581398eca05873a95bc59b3523ff1f"
+    },
+    {
+      "page": "191",
+      "kind": "new",
+      "admittedBy": "bark-review cfbe638 + neon 24a4966",
+      "master": "masters/scene-191.png",
+      "masterSha256": "6e7beeb4c779675f92e0d4f3da807ccf3016c253c6ba82bfb10064ec9f33c99b",
+      "readingImage": "images/published/bark-boat/r1/scene-191.webp",
+      "readingSha256": "e52881d20f9a22ca6650543ec6ec0e89228c08545adf698923ce2a8899b2b7d4"
+    },
+    {
+      "page": "192",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 196, carryover: both reviewers passed)",
+      "master": "masters/scene-192.png",
+      "masterSha256": "2f70e22f4271484fc1dd3cae9ef088ff4b986f29a776d6b0f7008e9ec3ab589d",
+      "readingImage": "images/published/bark-boat/r1/scene-192.webp",
+      "readingSha256": "c04259ccc2f0f19a32fb8f86e7d1b5a16a4d65dd95c3a21e1e5031f5b9cc0574"
+    },
+    {
+      "page": "193",
+      "kind": "new",
+      "admittedBy": "bark-review d03bb09 + neon 1948c25",
+      "master": "masters/scene-193.png",
+      "masterSha256": "78b84d6063fc1cae150b29115804f16ebce3843efed49784df8c944d502b433b",
+      "readingImage": "images/published/bark-boat/r1/scene-193.webp",
+      "readingSha256": "93cf654cbbc1cae0a67e3087e87c1ebadb63486970b0b4c7ab66e0f185d74dab"
+    },
+    {
+      "page": "194",
+      "kind": "new",
+      "admittedBy": "bark-review 49127f8 + neon dfc156b",
+      "master": "masters/scene-194.png",
+      "masterSha256": "99b7d72796171f41dd30fe0ef363fd6b6c91d9850cab63f43fe2d15761379ba4",
+      "readingImage": "images/published/bark-boat/r1/scene-194.webp",
+      "readingSha256": "bceb14c3ccbc2aaffe36990dbc50b272bd45a1cf43818bbcf0a31de20db8868a"
+    },
+    {
+      "page": "195",
+      "kind": "new",
+      "admittedBy": "bark-review 4a0cc9e + neon bc55f9f",
+      "master": "masters/scene-195.png",
+      "masterSha256": "42c86d1d10cf0b20115258b7db5947e9dd14eed23afef50bc2ebd5e554c4f2e0",
+      "readingImage": "images/published/bark-boat/r1/scene-195.webp",
+      "readingSha256": "9091a6d049fa52eb7084d9e5fafeff65b9b683d8ae5f0df640c915543bbf0aab"
+    },
+    {
+      "page": "196",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 202, carryover: both reviewers passed)",
+      "master": "masters/scene-196.png",
+      "masterSha256": "b2a3e16a2f11c0eee93a0ab85ce173bdb23d5653dd666c9fbe63eda8a651a853",
+      "readingImage": "images/published/bark-boat/r1/scene-196.webp",
+      "readingSha256": "c360985d69ec3982e28ff6aabc5a8423e4d98dc3603ce0cda7ff5efb0c3c29bb"
+    },
+    {
+      "page": "197",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 203, carryover: both reviewers passed)",
+      "master": "masters/scene-197.png",
+      "masterSha256": "13aa2caeb9f9b53bb75a3437a4b44c0865c0c19f71338a053c6140c73f0792eb",
+      "readingImage": "images/published/bark-boat/r1/scene-197.webp",
+      "readingSha256": "f00c71afaa0ef0b9ed161e598007e37c07c0d3548b4c9757d14a1083835caba3"
+    },
+    {
+      "page": "198",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 204, carryover: both reviewers passed)",
+      "master": "masters/scene-198.png",
+      "masterSha256": "89e6ca928ec9f30cea4ed160d75c33f8389c29533b6bc692dcf099f70ae120b7",
+      "readingImage": "images/published/bark-boat/r1/scene-198.webp",
+      "readingSha256": "6e9a2fd29f1defc0424511792c009056ed0889600142fb00aad95248fe7a29fc"
+    },
+    {
+      "page": "199",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 206, carryover: both reviewers passed)",
+      "master": "masters/scene-199.png",
+      "masterSha256": "48d094c1be50857ad15c24ba8a965ce01916749c2d6b12a7e84dfb670a894d03",
+      "readingImage": "images/published/bark-boat/r1/scene-199.webp",
+      "readingSha256": "42078e032f86d35ce33aff07fc5cfb94ad34726df831255998cc570af856bdc3"
+    },
+    {
+      "page": "200",
+      "kind": "new",
+      "admittedBy": "bark-review f7f9f53 + neon 80e0330",
+      "master": "masters/scene-200.png",
+      "masterSha256": "f3e6330163b8001291ec87e8175daf016545c4a614ca55298f75d6c87ed3f62c",
+      "readingImage": "images/published/bark-boat/r1/scene-200.webp",
+      "readingSha256": "d78a323826184ca635b3766985924ec9f9698e2d143175747d8ffe978790b6b7"
+    },
+    {
+      "page": "201",
+      "kind": "new",
+      "admittedBy": "bark-review 3cc40dd + neon ad0f6d1",
+      "master": "masters/scene-201.png",
+      "masterSha256": "42b2b29feecd0a5674057667e6393ba61a710e6b7b49e85a0d56914c53302ecc",
+      "readingImage": "images/published/bark-boat/r1/scene-201.webp",
+      "readingSha256": "9a685d05308acf7db6f282a087fe4c65e182e6e806539351d61611b54b11be80"
+    },
+    {
+      "page": "202",
+      "kind": "new",
+      "admittedBy": "bark-review 0931158 + neon b40f707",
+      "master": "masters/scene-202.png",
+      "masterSha256": "ab38df4e036aeb74814d7c98179ed8cc1557ddd54c0eb40dfae19442f1eb116a",
+      "readingImage": "images/published/bark-boat/r1/scene-202.webp",
+      "readingSha256": "cf34964560c89faafdc26afe2869a803e9671416de89a8f76b82134e318a3818"
+    },
+    {
+      "page": "203",
+      "kind": "kept",
+      "admittedBy": "T5 audit STAYS (old page 210, carryover: both reviewers passed)",
+      "master": "masters/scene-203.png",
+      "masterSha256": "aedf5009f0ec9f08e8165e969402a204c4941fbcef76b1285f557cc9771d3f29",
+      "readingImage": "images/published/bark-boat/r1/scene-203.webp",
+      "readingSha256": "e55bb9cbc3d700263e1e07d7199b6d2c18eb555895d0d13acbc6e688de9f8772"
+    },
+    {
+      "page": "204",
+      "kind": "new",
+      "admittedBy": "bark-review ce09154 + neon dcfff60",
+      "master": "masters/scene-204.png",
+      "masterSha256": "58f550e4e21310210e5496ddf0d4398752f37a4ba5798a74c78cd2162b23ea7a",
+      "readingImage": "images/published/bark-boat/r1/scene-204.webp",
+      "readingSha256": "f02b85171bd9119c03b05afb8d15a8a1d42a0f4253a0dd0aab8d8616863a3c71"
+    },
+    {
+      "page": "205",
+      "kind": "new",
+      "admittedBy": "bark-review ce09154 + neon dcfff60",
+      "master": "masters/scene-205.png",
+      "masterSha256": "ed04ce809cd63b80d06855ab3f574c34530abb17c62ea51b94921fe9680b5972",
+      "readingImage": "images/published/bark-boat/r1/scene-205.webp",
+      "readingSha256": "014c261de8f016317ee55fa8a4a6f9df2f65488e7b6fa5e7cb93ec81d9791e53"
+    },
+    {
+      "page": "206",
+      "kind": "new",
+      "admittedBy": "bark-review d64bb0e + neon 47dab9e",
+      "master": "masters/scene-206.png",
+      "masterSha256": "82941ad77bceab1a976965b1f547eeef05d2e367df33a2062c10c593bd67ccb8",
+      "readingImage": "images/published/bark-boat/r1/scene-206.webp",
+      "readingSha256": "2a98e6dac07769c9ed02a2bb3138a6a82344eadd6b0c2a56db29f581dbddb0ca"
+    },
+    {
+      "page": "207",
+      "kind": "new",
+      "admittedBy": "bark-review 0fad6a8 + neon 7fbb256",
+      "master": "masters/scene-207.png",
+      "masterSha256": "fa5ba6251c43fda87181a34084a15eb599980c004501d240a6a47bbea9458cb4",
+      "readingImage": "images/published/bark-boat/r1/scene-207.webp",
+      "readingSha256": "65494ff78fe18a5a6cbafc6672b2eb9e3d48d582efcf208acbe862c8e88cf81d"
+    },
+    {
+      "page": "208",
+      "kind": "new",
+      "admittedBy": "bark-review 7d3763b + neon 46ac119",
+      "master": "masters/scene-208.png",
+      "masterSha256": "d0dd4941877332556a92c22ce0910eac52b93e7bf4baeffbf7b3bd00cc8ad48d",
+      "readingImage": "images/published/bark-boat/r1/scene-208.webp",
+      "readingSha256": "d25535d3df4117bfdd5a30422db2ab04d2bb03b05d15fbd22ed604f42693e1d1"
+    },
+    {
+      "page": "209",
+      "kind": "new",
+      "admittedBy": "bark-review ff47e9c + neon cd3d416",
+      "master": "masters/scene-209.png",
+      "masterSha256": "2be5a8f8cca4a307f9cb0eb4e75acc1649fd3245f794ab35aaf9d18dcb698773",
+      "readingImage": "images/published/bark-boat/r1/scene-209.webp",
+      "readingSha256": "8714a59fc018e802f88a63a2a02cf847ff06b65e8fd8a50494cd31e7cff1be32"
+    },
+    {
+      "page": "210",
+      "kind": "new",
+      "admittedBy": "bark-review d4a8e52 + neon cd3d416",
+      "master": "masters/scene-210.png",
+      "masterSha256": "ec738a38a3cdc25b80843fcff0c926abfbb9449d1669bd014cabba941f42e445",
+      "readingImage": "images/published/bark-boat/r1/scene-210.webp",
+      "readingSha256": "c4e031ee249164d13fa34de50520f70d91b8a5314a1a5c51b1a5bab01c260dcf"
+    },
+    {
+      "page": "211",
+      "kind": "new",
+      "admittedBy": "bark-review 55284f4 + neon e87dcab",
+      "master": "masters/scene-211.png",
+      "masterSha256": "8a56a586f28bb1f8722b3467a85431b510e488221ed5b5755ff349b73a060fc0",
+      "readingImage": "images/published/bark-boat/r1/scene-211.webp",
+      "readingSha256": "03cdeebd99cfe2c3b87df20babfc43985b44e832ed234a588407378cc79bb139"
+    },
+    {
+      "page": "212",
+      "kind": "new",
+      "admittedBy": "bark-review cf1ca8d + neon 430cf3a",
+      "master": "masters/scene-212.png",
+      "masterSha256": "de9570b5e46d62b4ce4a7de5a37add3f77b6b59405a7e8637e7689174f47c837",
+      "readingImage": "images/published/bark-boat/r1/scene-212.webp",
+      "readingSha256": "3aac4cd1eeff84d3ccdd904d41646895167aa77ef950e37383df29b6d50e4354"
+    },
+    {
+      "page": "213",
+      "kind": "new",
+      "admittedBy": "bark-review 7ba6994 + neon 5a0e92c",
+      "master": "masters/scene-213.png",
+      "masterSha256": "e544a2777c4ef492eff93030e7f9eb72e35f4ee45bd168d4b9023d81945380dc",
+      "readingImage": "images/published/bark-boat/r1/scene-213.webp",
+      "readingSha256": "a723470822f4cff592fc4e970d371216e78a771693f59e3584a62e657e3101b9"
+    },
+    {
+      "page": "214",
+      "kind": "new",
+      "admittedBy": "bark-review cf1ca8d + neon 430cf3a",
+      "master": "masters/scene-214.png",
+      "masterSha256": "f115fd437bfdf7af630a442942aef06f3fbfd481888f42b7ea782507e6e7d5c5",
+      "readingImage": "images/published/bark-boat/r1/scene-214.webp",
+      "readingSha256": "546ac3cdbe74628c55e7e011e27bee0a8852d60422a7fb2b52e2dc1a896cc377"
+    },
+    {
+      "page": "215",
+      "kind": "new",
+      "admittedBy": "bark-review 6d911bc + neon 7122c31",
+      "master": "masters/scene-215.png",
+      "masterSha256": "a6c4535ca72849df0d11a774f012c343adc42b1d7f984650149ee2a280d8c530",
+      "readingImage": "images/published/bark-boat/r1/scene-215.webp",
+      "readingSha256": "068cbe7ac43c4b7e1230b1746c920c5588a97ee5e6deec2db726a0253ff4cb8b"
+    }
+  ]
+}

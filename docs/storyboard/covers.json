@@ -498,6 +498,36 @@
           }
         ]
       }
+    },
+    "bark-boat": {
+      "route": {
+        "story": "bark-boat"
+      },
+      "status": "approved",
+      "version": 1,
+      "width": 1024,
+      "height": 1536,
+      "placement": "replace",
+      "title": {
+        "en": "Кораблик из коры",
+        "ru": "Кораблик из коры",
+        "es": "Кораблик из коры"
+      },
+      "assets": {
+        "en": "https://mr-pinpin.github.io/chapter-bark-boat/storyboard/images/published/bark-boat/r1/title-ru.webp",
+        "ru": "https://mr-pinpin.github.io/chapter-bark-boat/storyboard/images/published/bark-boat/r1/title-ru.webp",
+        "es": "https://mr-pinpin.github.io/chapter-bark-boat/storyboard/images/published/bark-boat/r1/title-ru.webp"
+      },
+      "alt": {
+        "en": "Кораблик из коры",
+        "ru": "Кораблик из коры",
+        "es": "Кораблик из коры"
+      },
+      "approval": {
+        "basis": "Miguel approved public release of the completed 215-page Russian family edition, #1628, 2026-12-22.",
+        "reviewer": "bark-review and neon, both at file hash (bark-boat workspace reviews/release/manifest-check.md)",
+        "individualUserImageReview": true
+      }
     }
   }
 }

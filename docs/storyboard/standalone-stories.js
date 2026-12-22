@@ -75,7 +75,30 @@
     return value === 1 || value === '1' ? 1 : value === 2 || value === '2' ? 2 : null;
   }
 
+  // «Кораблик из коры», family edition r1: Russian only, 215 reviewed pages plus the title cover.
+  function completeBarkBoat(story) {
+    const base = 'images/published/bark-boat/r1/';
+    const ru = value => typeof value?.ru === 'string' && value.ru.trim();
+    if (story?.id !== 'bark-boat' || story.editionVersion !== 1 || String(story.languages) !== 'ru' || !ru(story.title) ||
+        story.cover?.ru !== base + 'title-ru.webp' || story.miniature !== base + 'miniature.webp' ||
+        !Array.isArray(story.scenes) || story.scenes.length !== 216 || !Array.isArray(story.spreads) || story.spreads.length !== 216 ||
+        !Array.isArray(story.sectionNav) || !story.sectionNav.every(item => ru(item.title) && Number.isInteger(item.startScene) &&
+          item.startScene > 0 && item.startScene < 216)) return false;
+    return story.scenes.every((scene, index) => {
+      const spread = story.spreads[index];
+      if (!scene || !ru(scene.alt) || !Array.isArray(scene.paragraphs?.ru) || !spread || spread.scenes?.length !== 1 || spread.scenes[0] !== index ||
+          !scene.paragraphs.ru.every(text => typeof text === 'string' && text.trim())) return false;
+      if (index === 0) return scene.id === 'bark-boat-title' && scene.role === 'title' && scene.image === story.cover.ru &&
+        scene.images?.ru === story.cover.ru && scene.paragraphs.ru.length === 0 && scene.width === 1024 && scene.height === 1536 &&
+        spread.style === 'cover' && spread.paper === 'portrait';
+      const id = 'scene-' + String(index).padStart(3, '0');
+      return scene.id === id && scene.role === undefined && scene.image === base + id + '.webp' && scene.paragraphs.ru.length > 0 &&
+        scene.width === 1536 && scene.height === 1024 && spread.style === 'elder' && spread.paper === 'landscape';
+    });
+  }
+
   function complete(story, chapter = story?.number ?? 1) {
+    if (story?.id === 'bark-boat') return completeBarkBoat(story);
     if (story?.id === 'scooby-bath') return completeScooby(story);
     if (story?.id === 'bath-magic') return completeBath(story);
     if (elderIds.includes(story?.id)) return completeElder(story);
@@ -233,6 +256,14 @@
   }
 
   async function load(id, legacyChapter) {
+    if (id === 'bark-boat') {
+      try {
+        const response = await fetch('stories/bark-boat.json', {cache:'no-cache'});
+        if (!response.ok) return null;
+        const story = await response.json();
+        return completeBarkBoat(story) ? story : null;
+      } catch { return null; }
+    }
     if (id === 'scooby-bath') {
       try {
         const response = await fetch('stories/scooby-bath.json', {cache:'no-cache'});
@@ -280,7 +311,9 @@
     } catch { return null; }
   }
 
-  function edition(story, lang) {
+  function edition(story, requested) {
+    // A single-language edition (story.languages) is read in its own language from every library.
+    const lang = Array.isArray(story.languages) && !story.languages.includes(requested) ? story.languages[0] : requested;
     return {
       title:story.title[lang], scenes:story.scenes.map(scene => ({paragraphs:scene.paragraphs[lang]})),
       images:story.scenes.map((scene, index) => ({...scene, scene:index + 1,
@@ -288,5 +321,5 @@
     };
   }
   window.standaloneStories = {complete, completeElder, compose, load, edition,
-    available:async () => (await Promise.all(['timber-tractor', 'home-sweet-home', 'one-day-in-the-forest', 'bath-magic', 'scooby-bath'].map(id => load(id)))).filter(Boolean)};
+    available:async () => (await Promise.all(['timber-tractor', 'home-sweet-home', 'one-day-in-the-forest', 'bath-magic', 'scooby-bath', 'bark-boat'].map(id => load(id)))).filter(Boolean)};
 })();

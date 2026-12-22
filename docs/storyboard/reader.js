@@ -172,7 +172,7 @@
       for (const section of story.sectionNav) {
         const spreadIndex = spreads.findIndex(spread => spread.scenes.includes(section.startScene));
         if (spreadIndex < 0) continue;
-        const link = element('a', '', section.title[language] || section.title.en);
+        const link = element('a', '', section.title[language] || section.title.en || section.title.ru);
         link.href = '#spread-' + (spreadIndex + 1);
         navigation.append(link);
       }
@@ -192,7 +192,7 @@
         const image = element('img');
         if (index < 2 || preview) image.src = asset.src;
         else image.dataset.src = asset.src;
-        image.alt = asset.alt[language] || asset.alt.en;
+        image.alt = asset.alt[language] || asset.alt.en || asset.alt.ru;
         image.width = asset.width;
         image.height = asset.height;
         if (index === 0 && titleCover?.placement === 'replace') {
