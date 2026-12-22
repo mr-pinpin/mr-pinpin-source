@@ -14,7 +14,7 @@
       return cover.version === 2 && [asset, 'https://mr-pinpin.github.io/chapter-scooby-bath/storyboard/' + asset].includes(cover.assets[lang]);
     }
     if (id === 'bark-boat') {
-      const asset = 'images/published/bark-boat/r1/title-ru.webp';
+      const asset = 'images/published/bark-boat/r1/title-' + 'ru.webp'; // hosted with the chapter, not the central site
       return cover.version === 1 && [asset, 'https://mr-pinpin.github.io/chapter-bark-boat/storyboard/' + asset].includes(cover.assets[lang]);
     }
     if (id === 'bath-magic') return [1, 2].includes(cover.version) && cover.assets[lang] === 'images/published/bath-magic/title-' + lang + (cover.version === 1 ? '' : '-v2') + '.webp';

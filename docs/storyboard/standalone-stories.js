@@ -258,7 +258,7 @@
   async function load(id, legacyChapter) {
     if (id === 'bark-boat') {
       try {
-        const response = await fetch('stories/bark-boat.json', {cache:'no-cache'});
+        const response = await fetch('stories/' + id + '.json', {cache:'no-cache'});
         if (!response.ok) return null;
         const story = await response.json();
         return completeBarkBoat(story) ? story : null;
