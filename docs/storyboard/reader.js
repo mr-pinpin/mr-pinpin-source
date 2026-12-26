@@ -68,6 +68,7 @@
   function observeImages(article, preview) {
     imageObserver?.disconnect();
     imageObserver = null;
+    if (!preview && window.adaptiveImages) { window.adaptiveImages.start(article); return; }
     const pending = [...article.querySelectorAll('img[data-src]')];
     if (preview || !('IntersectionObserver' in window)) {
       pending.forEach(loadImage);
@@ -194,6 +195,13 @@
         image.height = asset.height;
         if (index === 0 && titleCover?.placement === 'replace') {
           window.titleCovers.apply(image, titleCover, language, asset);
+        }
+        if (!preview && window.adaptiveImages) {
+          // Adaptive loading (adaptive-images.js): <picture>.light.webp first, the full picture
+          // when the line allows; print still loads every full picture through loadImage.
+          if (image.getAttribute('src')) { image.dataset.src = image.getAttribute('src'); image.removeAttribute('src'); }
+          image.dataset.light = image.dataset.src + '.light.webp';
+          image.dataset.page = String(index);
         }
         image.loading = index < 2 || preview ? 'eager' : 'lazy';
         image.decoding = 'async';
