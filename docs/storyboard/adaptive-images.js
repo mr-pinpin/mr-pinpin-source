@@ -30,6 +30,9 @@
   let bps = 0;                      // bytes per second, EWMA; 0 = not yet measured
   let samples = 0;
   let timer = 0;
+  // Downloads in progress. An Image that nothing references can be garbage-collected, and the
+  // browser then cancels its request (seen as ERR_ABORTED every ~26 s on bath-magic).
+  const inflight = new Set();
   const blank = new Map();          // page -> time it entered view without picture
   const stats = { bps: 0, samples: 0, blankEvents: 0, blankMs: 0, longestBlankMs: 0,
                   loads: { light: 0, sharp: 0 }, log: [] };
@@ -116,6 +119,7 @@
     active++;
     const probe = new Image();
     probe.decoding = 'async';
+    inflight.add(probe);
     let finished = false;
     // A stalled download must not hold one of the two slots: give up after a while and retry.
     // Expected time with the line shared by both slots, three times over, plus 5 s of slack:
@@ -131,6 +135,7 @@
       if (finished) return;
       finished = true;
       clearTimeout(stall);
+      inflight.delete(probe);
       const sharing = active;                        // downloads running when this one ended
       active--;
       p[kind + 'Busy'] = false;
