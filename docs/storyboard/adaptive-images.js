@@ -124,7 +124,12 @@
     // A stalled download must not hold one of the two slots: give up after a while and retry.
     // Expected time with the line shared by both slots, three times over, plus 5 s of slack:
     // about 8 s for a light picture on weak mobile data, about 40 s for a sharp one.
-    const limit = Math.max(8000, 5000 + 3 * MAX_ACTIVE * seconds(kind === 'light' ? LIGHT_BYTES : SHARP_BYTES));
+    // A full picture gets at least 45 s, and every timeout on the same picture doubles its limit,
+    // so a slow line can never keep cancelling the same download before it completes.
+    const tries = (p.failures && p.failures[kind]) || 0;
+    const base = Math.max(kind === 'light' ? 8000 : 45000,
+                          5000 + 3 * MAX_ACTIVE * seconds(kind === 'light' ? LIGHT_BYTES : SHARP_BYTES));
+    const limit = base * 2 ** tries;
     const stall = setTimeout(() => { probe.onload = probe.onerror = null; probe.src = ''; done(false); }, limit);
     const done = ok => {
       if (finished) return;
